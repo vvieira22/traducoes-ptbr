@@ -2,13 +2,13 @@
 
 ## Adicionar uma tradução
 
-1. Crie `games/<slug>/manifest.json` seguindo
+1. Crie `games/<slug>/` com `manifest.json`, `README.md` e
+   `GUIA_STEAM.txt`, seguindo
    [`games/prototype-ptbr/manifest.json`](games/prototype-ptbr/manifest.json).
 2. Adicione a entrada em [`catalog.json`](catalog.json).
 3. Coloque capturas em `games/<slug>/screenshots/`.
 4. Publique um **GitHub Release** com:
    - instalador (`.exe` ou `.zip`);
-   - pacote de documentação;
    - código-fonte;
    - `SHA256SUMS.txt`.
 5. Rode `python tools/validate_catalog.py`.

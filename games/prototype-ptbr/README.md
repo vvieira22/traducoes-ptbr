@@ -14,8 +14,10 @@ legendas de diálogo, cenas NIS e fontes com acentos.
 
 - [Instalador (Setup .exe)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Instalar_Traducao_Prototype_PTBR_Setup.exe)
 - [Código-fonte (.zip) — opcional, para auditoria](https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip)
+- [Guia da Steam (BBCode pronto para copiar)](GUIA_STEAM.txt)
 
 O `.exe` é o instalador. O `Source.zip` é só para auditoria/build; não é necessário para jogar.
+O texto publicado na Steam é mantido em `GUIA_STEAM.txt`.
 
 Confira os hashes no [manifesto](manifest.json) e no `SHA256SUMS.txt` do
 release.

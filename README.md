@@ -32,12 +32,13 @@ jogos.
   GitHub Pages.
 - [`launcher/`](launcher/) — protótipo de launcher que lê o catálogo, detecta
   jogos Steam instalados e prepara o download/instalação.
-- [`games/<slug>/manifest.json`](games/prototype-ptbr/manifest.json) — detalhes
-  de cada tradução.
+- [`games/<slug>/`](games/prototype-ptbr/) — README, guia da Steam,
+  capturas e `manifest.json` de cada tradução.
 
 ## Como adicionar um jogo
 
-1. Crie `games/<slug>/manifest.json` seguindo o exemplo do Prototype.
+1. Crie `games/<slug>/` com `manifest.json`, `README.md` e
+   `GUIA_STEAM.txt`, seguindo o exemplo do Prototype.
 2. Adicione uma entrada em `catalog.json`.
 3. Publique o instalador e o código-fonte em um **GitHub Release** com hashes
    SHA-256.

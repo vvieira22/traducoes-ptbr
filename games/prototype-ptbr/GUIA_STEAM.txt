@@ -1,15 +1,15 @@
-[h1]Tradução PT-BR — Prototype (Steam 2025) [Instalador + Desinstalador][/h1]
+[h1]Tradução PT-BR — Prototype (Steam 2025)[/h1]
 
 [b]Tradução completa em português do Brasil para o update de 29/09/2025 do
 Prototype na Steam (build 19788432).[/b] Inclui menus, HUD, objetivos,
 legendas de diálogo, cenas NIS e fontes com acentos. O instalador tem
 desinstalador no Painel de Controle e restaura os arquivos originais.
 
-[h2]Download[/h2]
+[h2]Download — como acessar[/h2]
+A Steam bloqueia links externos neste guia. Para baixar, faça uma destas opções:
 [list]
-[*][b]Página do projeto:[/b] [url=https://github.com/vvieira22/traducoes-ptbr]https://github.com/vvieira22/traducoes-ptbr[/url]
-[*][b]Download direto (release):[/b] [url=https://github.com/vvieira22/traducoes-ptbr/releases/tag/prototype-v1.1]https://github.com/vvieira22/traducoes-ptbr/releases/tag/prototype-v1.1[/url]
-[*][b]Código-fonte e hashes:[/b] [url=https://github.com/vvieira22/traducoes-ptbr]https://github.com/vvieira22/traducoes-ptbr[/url]
+[*]Pesquise no Google por [b]Tradução PT-BR Prototype 2025[/b] e abra a página oficial do projeto; ou
+[*]Use o link fixado no meu perfil.
 [/list]
 
 O instalador tem ~20 MB e [b]não contém arquivos do jogo[/b]. Ele aplica
@@ -25,14 +25,12 @@ apenas as diferenças de tradução sobre a sua instalação da Steam.
 [h2]Como instalar[/h2]
 [list=1]
 [*]Feche o Prototype.
-[*]Baixe o instalador na página do projeto.
+[*]Baixe o instalador pela página do projeto.
 [*]Execute o Setup como Administrador.
 [*]Confirme a pasta do jogo (ele detecta automaticamente).
 [*]Clique em Instalar. O próprio Setup aplica a tradução.
 [*]Abra o jogo pela Steam.
 [/list]
-
-[img]IMAGEM_CAPA[/img]
 
 [h2]Como desinstalar / restaurar[/h2]
 [b]Painel de Controle → Programas e Recursos → “Tradução PT-BR - Prototype”
@@ -51,16 +49,16 @@ de botão mantidos.
 
 [h2]Segurança e transparência[/h2]
 [list]
-[*]Código-fonte, instalador e dados no GitHub.
-[*]SHA-256 publicado no catálogo e no SHA256SUMS.txt.
-[*]Instalador não assinado; baixe só pelo link oficial do GitHub.
+[*]Instalador, código-fonte e dados de tradução publicados junto do download.
+[*]SHA-256 disponível na página do projeto.
+[*]Instalador não assinado; baixe apenas pela página oficial.
 [*]Nenhum arquivo do jogo é distribuído.
 [/list]
 
 [h2]Observações[/h2]
 [list]
 [*]Se a Steam atualizar o jogo e a tradução sumir, use “Reparar tradução”
-ou rode o Setup novamente.
+no Menu Iniciar ou rode o Setup novamente.
 [*]Mods que substituem os mesmos RCFs podem conflitar.
 [*]“Verificar integridade” na Steam baixa os arquivos originais.
 [/list]
