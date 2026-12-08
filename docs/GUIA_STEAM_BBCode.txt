@@ -1,0 +1,52 @@
+[h1]Tradução PT-BR — Prototype (Steam 2025)[/h1]
+
+Tradução para o [b]update de 29/09/2025[/b] (build [b]19788432[/b]).
+Menus, HUD, objetivos, legendas, cenas NIS e fontes com acentos.
+
+[h2]Requisitos[/h2]
+[list]
+[*]Prototype na Steam atualizado (build 19788432).
+[*]Windows 10/11 64 bits.
+[*]Executar o instalador como Administrador.
+[/list]
+
+[h2]Download[/h2]
+[url=LINK_DO_RELEASE]Baixar instalador (.zip)[/url]
+
+Instalador ~20 MB. Ele [b]não contém arquivos do jogo[/b]; aplica apenas as
+diferenças de tradução sobre a sua instalação da Steam.
+
+[h2]Como instalar[/h2]
+[list=1]
+[*]Feche o Prototype.
+[*]Execute o Setup como Administrador.
+[*]Confirme a pasta do jogo (detectada automaticamente).
+[*]Clique em Instalar. O próprio Setup aplica a tradução.
+[*]Abra o jogo pela Steam.
+[/list]
+
+[h2]Como desinstalar / restaurar[/h2]
+[b]Painel de Controle → Programas e Recursos → “Tradução PT-BR - Prototype”
+→ Desinstalar.[/b] O desinstalador restaura os arquivos originais.
+
+Também há os atalhos [b]Restaurar original[/b] e [b]Reparar tradução[/b] no
+Menu Iniciar. Ou use “Verificar integridade dos arquivos” na Steam.
+
+[h2]Observações[/h2]
+[list]
+[*]14.508 arquivos; TextBible 100%.
+[*]122 textos complementares traduzidos/revisados; nomes próprios e símbolos
+de botão mantidos.
+[*]Instalador não assinado. SmartScreen/antivírus pode alertar; o código-fonte
+está disponível para auditoria.
+[*]Se a Steam atualizar o jogo, use “Reparar tradução” ou rode o Setup
+novamente.
+[*]Código-fonte e hashes: [url=LINK_DO_REPOSITORIO]repositório[/url].
+[/list]
+
+[h2]Créditos[/h2]
+[list]
+[*]Tradução original: [b]Central de Traduções / GameVicio[/b].
+[*]Adaptação para o update 2025: [SEU_NOME].
+[*]Prototype © 2009 Activision Publishing, Inc. / Radical Entertainment.
+[/list]

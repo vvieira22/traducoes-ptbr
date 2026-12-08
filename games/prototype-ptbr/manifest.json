@@ -1,0 +1,62 @@
+{
+  "id": "prototype-ptbr",
+  "name": "Prototype",
+  "steam_appid": 10150,
+  "game_build": "19788432",
+  "game_build_date": "2025-09-29",
+  "language": "pt-BR",
+  "version": "1.1",
+  "status": "available",
+  "files_translated": 14508,
+  "textbible": "100%",
+  "installer": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Instalar_Traducao_Prototype_PTBR_Setup.exe",
+    "sha256": "3407362056A13F19E57878AA92338D7856A1BB0DAF12734555033BB6BC8DFF9A",
+    "size": 19861381,
+    "type": "inno-setup"
+  },
+  "package": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Setup.zip",
+    "sha256": "71555B9995B5219EA54F448E3AE340F5D5645DF593EB44B752F75F005AF88F0D",
+    "size": 20382429
+  },
+  "source": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip",
+    "sha256": "5FB6784648945E6D99452EC41ED2420768A82BF40DD5C342EC288AB55AB3FF2B",
+    "size": 3843841
+  },
+  "uninstall": {
+    "method": "inno-setup",
+    "restores_originals": true,
+    "panel": "Painel de Controle > Programas e Recursos > Tradução PT-BR - Prototype"
+  },
+  "requirements": [
+    "Windows 10/11 64 bits",
+    "Prototype na Steam no build 19788432 (update de 29/09/2025)",
+    "Executar o instalador como Administrador"
+  ],
+  "credits": {
+    "original_translation": "Central de Traduções / GameVicio",
+    "adaptation": "comunidade",
+    "game": "Prototype © 2009 Activision Publishing, Inc. / Radical Entertainment"
+  },
+  "notes": [
+    "O instalador não contém arquivos do jogo; aplica apenas as diferenças de tradução.",
+    "TextBible preenchido por completo; nomes próprios e símbolos de botão mantidos.",
+    "122 textos complementares foram traduzidos automaticamente e revisados nos termos principais.",
+    "Verificar integridade na Steam desfaz a tradução; use o atalho Reparar tradução ou rode o Setup novamente.",
+    "Instalador não assinado; o código-fonte está disponível para auditoria."
+  ],
+  "changelog": [
+    {
+      "version": "1.1",
+      "date": "2026-12-07",
+      "changes": [
+        "TextBible 100% preenchido.",
+        "Setup aplica a tradução diretamente.",
+        "Desinstalador no Painel de Controle restaura os arquivos originais.",
+        "Visual preto/vermelho e créditos à tradução original."
+      ]
+    }
+  ]
+}

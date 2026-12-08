@@ -1,0 +1,39 @@
+# Como contribuir
+
+## Adicionar uma tradução
+
+1. Crie `games/<slug>/manifest.json` seguindo
+   [`games/prototype-ptbr/manifest.json`](games/prototype-ptbr/manifest.json).
+2. Adicione a entrada em [`catalog.json`](catalog.json).
+3. Coloque capturas em `games/<slug>/screenshots/`.
+4. Publique um **GitHub Release** com:
+   - instalador (`.exe` ou `.zip`);
+   - pacote de documentação;
+   - código-fonte;
+   - `SHA256SUMS.txt`.
+5. Rode `python tools/validate_catalog.py`.
+6. Abra um Pull Request.
+
+## Requisitos
+
+- A tradução deve ser sua ou ter autorização/créditos do autor original.
+- **Nenhum arquivo do jogo** pode ser incluído (assets, executáveis,
+  arquivos de dados originais, cracks).
+- O instalador deve ser verificável: HTTPS + SHA-256 + fonte.
+- Deve haver um jeito de **desinstalar/restaurar** o original.
+- Créditos claros no manifesto e no instalador.
+- Licença compatível com a distribuição do instalador/código.
+
+## Validação
+
+```powershell
+python tools/validate_catalog.py
+```
+
+O CI roda essa validação em todo Pull Request.
+
+## Estilo
+
+- IDs em minúsculas, com hífen (`prototype-ptbr`).
+- Versões semânticas (`1.1`, `1.0.2`).
+- Descrições curtas, sem spoilers.

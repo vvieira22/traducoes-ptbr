@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/vvieira22/traducoes-ptbr/schema/catalog.schema.json",
+  "title": "Catálogo de traduções PT-BR",
+  "type": "object",
+  "required": ["version", "updated_at", "games"],
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "updated_at": { "type": "string" },
+    "repository": { "type": "string" },
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "steam_appid", "build", "language", "version", "status", "installer", "source", "credits"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string" },
+          "steam_appid": { "type": "integer" },
+          "build": { "type": "string" },
+          "language": { "type": "string" },
+          "version": { "type": "string" },
+          "status": { "enum": ["available", "beta", "planned", "deprecated"] },
+          "summary": { "type": "string" },
+          "credits": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "installer": { "$ref": "#/definitions/artifact" },
+          "package": { "$ref": "#/definitions/artifact" },
+          "source": { "$ref": "#/definitions/artifact" },
+          "manifest": { "type": "string" },
+          "screenshots": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "artifact": {
+      "type": "object",
+      "required": ["url", "sha256", "size"],
+      "properties": {
+        "url": { "type": "string", "pattern": "^https://" },
+        "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" },
+        "size": { "type": "integer", "minimum": 1 },
+        "type": { "type": "string" }
+      }
+    }
+  }
+}

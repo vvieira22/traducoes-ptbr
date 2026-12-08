@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-07",
+  "repository": "https://github.com/vvieira22/traducoes-ptbr",
+  "games": [
+    {
+      "id": "prototype-ptbr",
+      "name": "Prototype",
+      "steam_appid": 10150,
+      "build": "19788432",
+      "language": "pt-BR",
+      "version": "1.1",
+      "status": "available",
+      "summary": "Menus, HUD, objetivos, legendas de diálogo, cenas NIS e fontes com acentos.",
+      "credits": "Central de Traduções / GameVicio",
+      "tags": ["ação", "mundo aberto", "steam"],
+      "installer": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Instalar_Traducao_Prototype_PTBR_Setup.exe",
+        "sha256": "3407362056A13F19E57878AA92338D7856A1BB0DAF12734555033BB6BC8DFF9A",
+        "size": 19861381,
+        "type": "inno-setup"
+      },
+      "package": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Setup.zip",
+        "sha256": "71555B9995B5219EA54F448E3AE340F5D5645DF593EB44B752F75F005AF88F0D",
+        "size": 20382429
+      },
+      "source": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip",
+        "sha256": "5FB6784648945E6D99452EC41ED2420768A82BF40DD5C342EC288AB55AB3FF2B",
+        "size": 3843841
+      },
+      "manifest": "games/prototype-ptbr/manifest.json",
+      "screenshots": [
+        "games/prototype-ptbr/screenshots/01_titulo.png",
+        "games/prototype-ptbr/screenshots/02_menu.png",
+        "games/prototype-ptbr/screenshots/03_video.png",
+        "games/prototype-ptbr/screenshots/04_carregar.png"
+      ]
+    }
+  ]
+}
