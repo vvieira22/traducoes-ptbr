@@ -15,11 +15,6 @@
     "size": 19861381,
     "type": "inno-setup"
   },
-  "package": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Setup.zip",
-    "sha256": "71555B9995B5219EA54F448E3AE340F5D5645DF593EB44B752F75F005AF88F0D",
-    "size": 20382429
-  },
   "source": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip",
     "sha256": "5FB6784648945E6D99452EC41ED2420768A82BF40DD5C342EC288AB55AB3FF2B",

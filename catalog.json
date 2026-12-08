@@ -13,17 +13,16 @@
       "status": "available",
       "summary": "Menus, HUD, objetivos, legendas de diálogo, cenas NIS e fontes com acentos.",
       "credits": "Central de Traduções / GameVicio",
-      "tags": ["ação", "mundo aberto", "steam"],
+      "tags": [
+        "ação",
+        "mundo aberto",
+        "steam"
+      ],
       "installer": {
         "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Instalar_Traducao_Prototype_PTBR_Setup.exe",
         "sha256": "3407362056A13F19E57878AA92338D7856A1BB0DAF12734555033BB6BC8DFF9A",
         "size": 19861381,
         "type": "inno-setup"
-      },
-      "package": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Setup.zip",
-        "sha256": "71555B9995B5219EA54F448E3AE340F5D5645DF593EB44B752F75F005AF88F0D",
-        "size": 20382429
       },
       "source": {
         "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip",

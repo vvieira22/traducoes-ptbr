@@ -13,8 +13,9 @@ legendas de diálogo, cenas NIS e fontes com acentos.
 ## Download
 
 - [Instalador (Setup .exe)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Instalar_Traducao_Prototype_PTBR_Setup.exe)
-- [Pacote completo (.zip)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Setup.zip)
-- [Código-fonte (.zip)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip)
+- [Código-fonte (.zip) — opcional, para auditoria](https://github.com/vvieira22/traducoes-ptbr/releases/download/prototype-v1.1/Traducao_Prototype_PTBR_v1.0_Source.zip)
+
+O `.exe` é o instalador. O `Source.zip` é só para auditoria/build; não é necessário para jogar.
 
 Confira os hashes no [manifesto](manifest.json) e no `SHA256SUMS.txt` do
 release.
