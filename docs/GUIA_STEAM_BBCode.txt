@@ -1,52 +1,76 @@
-[h1]Tradução PT-BR — Prototype (Steam 2025)[/h1]
+[h1]Tradução PT-BR — Prototype (Steam 2025) [Instalador + Desinstalador][/h1]
 
-Tradução para o [b]update de 29/09/2025[/b] (build [b]19788432[/b]).
-Menus, HUD, objetivos, legendas, cenas NIS e fontes com acentos.
+[b]Tradução completa em português do Brasil para o update de 29/09/2025 do
+Prototype na Steam (build 19788432).[/b] Inclui menus, HUD, objetivos,
+legendas de diálogo, cenas NIS e fontes com acentos. O instalador tem
+desinstalador no Painel de Controle e restaura os arquivos originais.
+
+[h2]Download[/h2]
+[list]
+[*][b]Página do projeto:[/b] [url=https://github.com/vvieira22/traducoes-ptbr]https://github.com/vvieira22/traducoes-ptbr[/url]
+[*][b]Download direto (release):[/b] [url=https://github.com/vvieira22/traducoes-ptbr/releases/tag/prototype-v1.1]https://github.com/vvieira22/traducoes-ptbr/releases/tag/prototype-v1.1[/url]
+[*][b]Código-fonte e hashes:[/b] [url=https://github.com/vvieira22/traducoes-ptbr]https://github.com/vvieira22/traducoes-ptbr[/url]
+[/list]
+
+O instalador tem ~20 MB e [b]não contém arquivos do jogo[/b]. Ele aplica
+apenas as diferenças de tradução sobre a sua instalação da Steam.
 
 [h2]Requisitos[/h2]
 [list]
-[*]Prototype na Steam atualizado (build 19788432).
+[*]Prototype na Steam, atualizado para o build 19788432 (update de 29/09/2025).
 [*]Windows 10/11 64 bits.
 [*]Executar o instalador como Administrador.
 [/list]
 
-[h2]Download[/h2]
-[url=LINK_DO_RELEASE]Baixar instalador (.zip)[/url]
-
-Instalador ~20 MB. Ele [b]não contém arquivos do jogo[/b]; aplica apenas as
-diferenças de tradução sobre a sua instalação da Steam.
-
 [h2]Como instalar[/h2]
 [list=1]
 [*]Feche o Prototype.
+[*]Baixe o instalador na página do projeto.
 [*]Execute o Setup como Administrador.
-[*]Confirme a pasta do jogo (detectada automaticamente).
+[*]Confirme a pasta do jogo (ele detecta automaticamente).
 [*]Clique em Instalar. O próprio Setup aplica a tradução.
 [*]Abra o jogo pela Steam.
 [/list]
+
+[img]IMAGEM_CAPA[/img]
 
 [h2]Como desinstalar / restaurar[/h2]
 [b]Painel de Controle → Programas e Recursos → “Tradução PT-BR - Prototype”
 → Desinstalar.[/b] O desinstalador restaura os arquivos originais.
 
-Também há os atalhos [b]Restaurar original[/b] e [b]Reparar tradução[/b] no
-Menu Iniciar. Ou use “Verificar integridade dos arquivos” na Steam.
+Também há o atalho [b]Restaurar original[/b] no Menu Iniciar, ou use
+“Verificar integridade dos arquivos” na Steam.
+
+[h2]O que foi traduzido[/h2]
+[list]
+[*]14.508 arquivos: menus, HUD, objetivos, legendas, cenas NIS e fontes.
+[*]TextBible 100% preenchido.
+[*]122 textos complementares traduzidos/revisados; nomes próprios e símbolos
+de botão mantidos.
+[/list]
+
+[h2]Segurança e transparência[/h2]
+[list]
+[*]Código-fonte, instalador e dados no GitHub.
+[*]SHA-256 publicado no catálogo e no SHA256SUMS.txt.
+[*]Instalador não assinado; baixe só pelo link oficial do GitHub.
+[*]Nenhum arquivo do jogo é distribuído.
+[/list]
 
 [h2]Observações[/h2]
 [list]
-[*]14.508 arquivos; TextBible 100%.
-[*]122 textos complementares traduzidos/revisados; nomes próprios e símbolos
-de botão mantidos.
-[*]Instalador não assinado. SmartScreen/antivírus pode alertar; o código-fonte
-está disponível para auditoria.
-[*]Se a Steam atualizar o jogo, use “Reparar tradução” ou rode o Setup
-novamente.
-[*]Código-fonte e hashes: [url=LINK_DO_REPOSITORIO]repositório[/url].
+[*]Se a Steam atualizar o jogo e a tradução sumir, use “Reparar tradução”
+ou rode o Setup novamente.
+[*]Mods que substituem os mesmos RCFs podem conflitar.
+[*]“Verificar integridade” na Steam baixa os arquivos originais.
 [/list]
 
 [h2]Créditos[/h2]
 [list]
 [*]Tradução original: [b]Central de Traduções / GameVicio[/b].
-[*]Adaptação para o update 2025: [SEU_NOME].
+[*]Adaptação para o update de 29/09/2025: [b]Vitor Vieira (vvieira22)[/b].
 [*]Prototype © 2009 Activision Publishing, Inc. / Radical Entertainment.
 [/list]
+
+[b]Palavras-chave:[/b] tradução, português, português do Brasil, PT-BR,
+Brasil, localização, Prototype, Steam, update 2025, instalador, desinstalador.
