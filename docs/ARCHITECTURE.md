@@ -17,7 +17,7 @@ catalog.json                  # índice de todos os jogos
 schema/catalog.schema.json    # contrato do catálogo
 index.html                    # site estático com busca
 launcher/                     # protótipo de launcher
-tools/validate_catalog.py     # validação usada no CI
+tools/validate_catalog.py     # validação local do catálogo
 docs/                         # documentação do hub
 games/<slug>/manifest.json    # contrato da tradução
 games/<slug>/README.md        # página do jogo
@@ -47,8 +47,9 @@ experiência e os campos do catálogo são iguais.
 - `manifest` (caminho do manifesto detalhado);
 - `screenshots`, `credits`, `tags`.
 
-O CI valida o JSON, os hashes, os links HTTPS e a existência dos arquivos
-locais. O release de cada jogo é um **GitHub Release** com assets.
+A validação local confere o JSON, os hashes, os links HTTPS e a existência
+dos arquivos locais. O release de cada jogo é um **GitHub Release** com
+assets.
 
 ## Site
 

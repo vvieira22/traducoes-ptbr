@@ -30,7 +30,7 @@
 python tools/validate_catalog.py
 ```
 
-O CI roda essa validação em todo Pull Request.
+Rode essa validação localmente antes de abrir um Pull Request.
 
 ## Estilo
 
