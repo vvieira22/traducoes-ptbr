@@ -1,59 +1,59 @@
-# Arquitetura do hub de traduções
+﻿# Arquitetura do hub de traduÃ§Ãµes
 
 ## Objetivo
 
-Um catálogo aberto de traduções PT-BR com:
+Um catÃ¡logo aberto de traduÃ§Ãµes PT-BR com:
 
-- descoberta fácil (site/launcher, busca por nome/AppID);
-- instaladores oficiais, com SHA-256 e código-fonte;
-- desinstalação que restaura o jogo;
-- créditos e licença de cada tradução;
-- nenhum arquivo de jogo distribuído.
+- descoberta fÃ¡cil (site/launcher, busca por nome/AppID);
+- instaladores oficiais, com SHA-256 e cÃ³digo-fonte;
+- desinstalaÃ§Ã£o que restaura o jogo;
+- crÃ©ditos e licenÃ§a de cada traduÃ§Ã£o;
+- nenhum arquivo de jogo distribuÃ­do.
 
-## Estrutura do repositório
+## Estrutura do repositÃ³rio
 
 ```
-catalog.json                 # índice de todos os jogos
-schema/catalog.schema.json   # contrato do catálogo
-games/<slug>/manifest.json   # detalhes da tradução
+catalog.json                 # Ã­ndice de todos os jogos
+schema/catalog.schema.json   # contrato do catÃ¡logo
+games/<slug>/manifest.json   # detalhes da traduÃ§Ã£o
 games/<slug>/screenshots/    # capturas
-index.html                   # site estático com busca
-launcher/                    # protótipo de launcher
-tools/validate_catalog.py    # validação usada no CI
+index.html                   # site estÃ¡tico com busca
+launcher/                    # protÃ³tipo de launcher
+tools/validate_catalog.py    # validaÃ§Ã£o usada no CI
 ```
 
-## Catálogo
+## CatÃ¡logo
 
-`catalog.json` é a fonte de verdade. Cada entrada tem:
+`catalog.json` Ã© a fonte de verdade. Cada entrada tem:
 
 - `id`, `name`, `steam_appid`, `build`, `language`, `version`, `status`;
 - `installer` (URL, SHA-256, tamanho, tipo);
 - `package` (opcional, ZIP com leia-me e capturas);
-- `source` (código-fonte e dados);
+- `source` (cÃ³digo-fonte e dados);
 - `manifest` (caminho do manifesto detalhado);
 - `screenshots`, `credits`, `tags`.
 
-O CI valida o JSON, os hashes, os links HTTPS e a existência dos arquivos
-locais. O release de cada jogo é um **GitHub Release** com assets.
+O CI valida o JSON, os hashes, os links HTTPS e a existÃªncia dos arquivos
+locais. O release de cada jogo Ã© um **GitHub Release** com assets.
 
 ## Site
 
-`index.html` lê `catalog.json` no navegador e permite buscar por nome,
+`index.html` lÃª `catalog.json` no navegador e permite buscar por nome,
 AppID ou tag. Pode ser publicado no GitHub Pages (branch `main`, raiz).
-Como é estático, não precisa de servidor.
+Como Ã© estÃ¡tico, nÃ£o precisa de servidor.
 
-## Launcher (protótipo)
+## Launcher (protÃ³tipo)
 
 `launcher/catalog_launcher.py`:
 
-1. Lê o catálogo (raw do GitHub ou `catalog.json` local).
+1. LÃª o catÃ¡logo (raw do GitHub ou `catalog.json` local).
 2. Detecta jogos Steam instalados lendo `libraryfolders.vdf` e
    `appmanifest_*.acf`.
-3. Mostra quais têm tradução disponível.
+3. Mostra quais tÃªm traduÃ§Ã£o disponÃ­vel.
 4. Baixa o instalador do release, confere o SHA-256 e abre o Setup.
 
-O launcher nunca executa scripts arbitrários: só o instalador declarado no
-catálogo, após conferir o hash e com confirmação do usuário.
+O launcher nunca executa scripts arbitrÃ¡rios: sÃ³ o instalador declarado no
+catÃ¡logo, apÃ³s conferir o hash e com confirmaÃ§Ã£o do usuÃ¡rio.
 
 ## Adicionar um jogo
 
@@ -62,7 +62,7 @@ catálogo, após conferir o hash e com confirmação do usuário.
 3. Crie um release com:
    - instalador assinado ou com hash;
    - pacote `.zip`;
-   - código-fonte;
+   - cÃ³digo-fonte;
    - `SHA256SUMS.txt`.
 4. Inclua capturas em `games/<slug>/screenshots/`.
 5. Rode `python tools/validate_catalog.py`.
@@ -70,19 +70,20 @@ catálogo, após conferir o hash e com confirmação do usuário.
 
 ## Escalabilidade
 
-- O catálogo é um único JSON; o site e o launcher o consomem.
-- Para muitos jogos, cada tradução pode ter seu próprio repositório e o
-  catálogo só aponta para o release (URL + hash).
+- O catÃ¡logo Ã© um Ãºnico JSON; o site e o launcher o consomem.
+- Para muitos jogos, cada traduÃ§Ã£o pode ter seu prÃ³prio repositÃ³rio e o
+  catÃ¡logo sÃ³ aponta para o release (URL + hash).
 - O launcher pode filtrar automaticamente pelos AppIDs instalados, o que
-  resolve “qual tradução serve no meu PC?”.
-- Futuro: catálogo assinado, atualizações delta (como no Prototype) e
-  instalação silenciosa com progresso.
+  resolve â€œqual traduÃ§Ã£o serve no meu PC?â€.
+- Futuro: catÃ¡logo assinado, atualizaÃ§Ãµes delta (como no Prototype) e
+  instalaÃ§Ã£o silenciosa com progresso.
 
-## Segurança
+## SeguranÃ§a
 
-- HTTPS obrigatório.
-- SHA-256 publicado no catálogo, no release e no `SHA256SUMS.txt`.
-- Código-fonte e build reproduzível.
-- Assinatura de código recomendada (SignPath Foundation para open source,
+- HTTPS obrigatÃ³rio.
+- SHA-256 publicado no catÃ¡logo, no release e no `SHA256SUMS.txt`.
+- CÃ³digo-fonte e build reproduzÃ­vel.
+- Assinatura de cÃ³digo recomendada (SignPath Foundation para open source,
   OV/EV para projetos comerciais).
-- Nenhum arquivo de jogo, crack ou conteúdo pirata.
+- Nenhum arquivo de jogo, crack ou conteÃºdo pirata.
+
