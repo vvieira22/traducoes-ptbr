@@ -31,6 +31,11 @@ release.
 
 ## Como instalar
 
+> **Atualizando da v1.0:** se a tradução antiga já está aplicada, rode
+> **“Verificar integridade dos arquivos”** na Steam antes de usar este Setup.
+> Assim os arquivos originais são restaurados e o backup da v1.1 é criado
+> corretamente.
+
 1. Feche o Grand Theft Auto IV e o Rockstar Games Launcher.
 2. Execute o Setup como Administrador.
 3. Confirme a pasta do jogo (detectada automaticamente pela Steam; aceita
