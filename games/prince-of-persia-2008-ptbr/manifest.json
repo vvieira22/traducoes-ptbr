@@ -5,7 +5,7 @@
   "game_build": "604",
   "game_build_note": "build atual da Steam (AppID 19980)",
   "language": "pt-BR",
-  "version": "1.1",
+  "version": "1.2",
   "status": "available",
   "files_translated": 8175,
   "texts": {
@@ -13,15 +13,15 @@
     "menu_and_ui": 83
   },
   "installer": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
-    "sha256": "E6A46CFA64B38426185B1EF347896EC9BF57ABC7A9DDE5F997F48F92C76FC8D2",
-    "size": 4942238,
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
+    "sha256": "A05D6F664EF2C0ACD15AF157C94A819E9592B33A888752627BCFCCCB44A21F3F",
+    "size": 4944811,
     "type": "inno-setup"
   },
   "source": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip",
-    "sha256": "D9F9B7D3FABCEF5853B6812E3D1DDB234FA8056EA1415A893D7B2673CC3DAD04",
-    "size": 3589354
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip",
+    "sha256": "EAA70ACC0BFCA6B611B9E7775BAE3574E9EDC54E327FCEDA07A87EF214F1025D",
+    "size": 2565653
   },
   "uninstall": {
     "method": "inno-setup",
@@ -43,6 +43,8 @@
   "notes": [
     "O instalador não distribui arquivos completos do jogo; aplica apenas patches diferenciais (zstd) sobre os arquivos originais.",
     "O SHA-256 dos arquivos originais é validado antes de qualquer alteração; um jogo atualizado pela Steam é recusado com aviso.",
+    "Menus de pausa, opções, controles, saves, dicas e legendas ficam em português; o menu principal (MAIN MENU / NEW GAME / LOAD GAME) é desenhado pelo jogo fora do pacote de localização e permanece em inglês.",
+    "O instalador ativa o V-Sync no registro do jogo; essa é a correção conhecida para o travamento no carregamento ao iniciar um New Game. Se ainda travar, limite o processo a 1 núcleo de CPU no Gerenciador de Tarefas.",
     "Backup automático dos originais em <instalação>\\backup; a desinstalação restaura apenas se o arquivo atual ainda for o traduzido.",
     "Verificar integridade na Steam desfaz a tradução; execute o Setup novamente para reaplicar.",
     "Áudio permanece em inglês (a tradução cobre textos, menus e legendas).",
@@ -50,15 +52,25 @@
   ],
   "changelog": [
     {
+      "version": "1.2",
+      "date": "2026-12-09",
+      "changes": [
+        "Menu/pausa/opções traduzidos também no primeiro pacote inglês do Game Bootstrap (o jogo usa esse pacote; a 1.1 traduzia apenas o segundo).",
+        "Textos aplicados sem alterar a cauda/estrutura dos pacotes, evitando o crash de inicialização.",
+        "Instalador ativa o V-Sync, correção conhecida do travamento no New Game.",
+        "Instalador atualiza automaticamente quem tem a versão 1.1 (delta 1.1 → 1.2).",
+        "Pacote de legendas mantido na estrutura exata do build da Steam (8.092 textos)."
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-09",
       "changes": [
         "Port da tradução (feita originalmente para a versão GOG) para o build atual da Steam.",
         "8.092 diálogos e 83 textos de menu/interface reconstruídos a partir do pacote original.",
         "Pacotes de localização remontados na estrutura exata do build da Steam.",
-        "Patches diferenciais zstd: ~1,9 MB no total, sem distribuir arquivos do jogo.",
-        "Instalador com detecção da Steam, validação SHA-256, backup e restauração.",
-        "Corrigido o crash de inicialização causado pelo deslocamento do cabeçalho do recurso de menu."
+        "Patches diferenciais zstd, sem distribuir arquivos do jogo.",
+        "Instalador com detecção da Steam, validação SHA-256, backup e restauração."
       ]
     }
   ]

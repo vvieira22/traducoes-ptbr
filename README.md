@@ -19,7 +19,7 @@ jogos.
 | [Alan Wake](games/alan-wake-ptbr/README.md) | 108710 | 14596864 | 1.0 | Disponível |
 | [Grand Theft Auto IV: The Complete Edition](games/gta-iv-ptbr/README.md) | 12210 | 14009960 | 1.1 | Disponível |
 | [Fahrenheit: Indigo Prophecy Remastered](games/fahrenheit-ptbr/README.md) | 312840 | 1134738 | 1.1 | Disponível |
-| [Prince of Persia (2008)](games/prince-of-persia-2008-ptbr/README.md) | 19980 | 604 | 1.1 | Disponível |
+| [Prince of Persia (2008)](games/prince-of-persia-2008-ptbr/README.md) | 19980 | 604 | 1.2 | Disponível |
 
 ## Como instalar uma tradução
 

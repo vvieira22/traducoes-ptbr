@@ -9,8 +9,8 @@
 
 | Arquivo | Tamanho | SHA-256 |
 |---------|---------|---------|
-| [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `E6A46CFA64B38426185B1EF347896EC9BF57ABC7A9DDE5F997F48F92C76FC8D2` |
-| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip) | 3,59 MB | `D9F9B7D3FABCEF5853B6812E3D1DDB234FA8056EA1415A893D7B2673CC3DAD04` |
+| [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `A05D6F664EF2C0ACD15AF157C94A819E9592B33A888752627BCFCCCB44A21F3F` |
+| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip) | 2,57 MB | `EAA70ACC0BFCA6B611B9E7775BAE3574E9EDC54E327FCEDA07A87EF214F1025D` |
 
 Confira também o `SHA256SUMS.txt` do release.
 
@@ -44,6 +44,12 @@ o traduzido**. Se a Steam atualizou o jogo, os arquivos dela são preservados.
 
 ## Observações
 
+- **Menu principal** (`MAIN MENU` / `NEW GAME` / `LOAD GAME`) é desenhado
+  pelo próprio jogo fora do pacote de localização e permanece em inglês.
+  Pausa, opções, controles, saves, dicas e legendas ficam em português.
+- O instalador **ativa o V-Sync**; essa é a correção conhecida para o
+  travamento no carregamento ao iniciar um New Game. Se ainda travar, limite
+  o processo a 1 núcleo de CPU no Gerenciador de Tarefas.
 - **Verificar integridade dos arquivos** na Steam desfaz a tradução; rode o
   Setup novamente para reaplicar.
 - Se a Steam atualizar o jogo, o instalador avisa que o build não é mais
@@ -62,7 +68,7 @@ DataPC_lod.forge  4AF715CB9A2A6D2BFF228DDD112BBFA984B4763EA5F9CB18753F6DF88BD619
 Traduzidos:
 
 ```
-DataPC.forge      602DDFB6C931ED485423110E3172D2F028A64AF78BCE17F414718CA9D1C5495D
+DataPC.forge      3D4CA5BD0E6B8DDD3E9845158D0BF3788510D6C809E733702FB4B623C4BC28CA
 DataPC_lod.forge  B4F5974C00ADF48C32E4E27FDFE44DB04A2844B8B31E640C0E49F522494F2260
 ```
 
