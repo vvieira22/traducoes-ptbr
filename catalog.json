@@ -74,9 +74,9 @@
       "steam_appid": 12210,
       "build": "14009960",
       "language": "pt-BR",
-      "version": "1.0",
+      "version": "1.1",
       "status": "available",
-      "summary": "Jogo base, The Lost and Damned e The Ballad of Gay Tony: menus, celular, internet, legendas e fontes com acentos.",
+      "summary": "Jogo base, TLAD e TBoGT: menus, celular, internet, legendas e fontes. Agora em patches diferenciais de ~2 MB.",
       "credits": "GTACentral / Afrânio Bezerra, Xaplef e comunidade",
       "tags": [
         "ação",
@@ -84,15 +84,15 @@
         "steam"
       ],
       "installer": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.0/Instalar_Traducao_GTA_IV_PTBR_Setup.exe",
-        "sha256": "FBAD23E44C4D6CDE1FBEBDF900253EEA2011E49F4B599962066C99B6399DF01D",
-        "size": 4999942,
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.1/Instalar_Traducao_GTA_IV_PTBR_Setup.exe",
+        "sha256": "86D654EF81BEF7AFB8082BACF20DFB5001C1011239BE8CD531C9B484048E79B9",
+        "size": 5331929,
         "type": "inno-setup"
       },
       "source": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.0/Traducao_GTA_IV_PTBR_v1.0_Source.zip",
-        "sha256": "40DFD531AF68C226A2944A508B554DDEFC0C0FB331B2A99253324D72FB9E8D18",
-        "size": 3356051
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.1/Traducao_GTA_IV_PTBR_v1.1_Source.zip",
+        "sha256": "7506312C4BE0D3ECDCA73CB30CBD7E57931AB227D36FC2F7E84C217A957A3EF7",
+        "size": 2983131
       },
       "manifest": "games/gta-iv-ptbr/manifest.json",
       "screenshots": [

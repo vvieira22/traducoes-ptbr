@@ -14,15 +14,17 @@ A Steam bloqueia links externos neste guia. Para baixar, faça uma destas opçõ
 [*]Use o link fixado no meu perfil.
 [/list]
 
-O instalador tem cerca de 4,8 MB e [b]não contém arquivos originais de backup do jogo[/b].
-Ele copia apenas os arquivos de textos e fontes da localização em português.
+O instalador tem cerca de 4 MB e [b]não contém os arquivos do jogo[/b]:
+ele leva apenas os patches diferenciais (~2 MB) e aplica sobre a sua
+instalação legítima da Steam.
 
 [h2]Requisitos[/h2]
 [list]
 [*]Grand Theft Auto IV: The Complete Edition na Steam (AppID 12210, build 14009960).
-[*]Idioma do jogo mantido em [b]Inglês (English)[/b] na Steam / Rockstar Games Launcher.
 [*]Windows 10/11 64 bits.
 [*]Executar o instalador como Administrador.
+[*]Cerca de 50 MB livres durante a instalação (backup + temporário).
+[*]Idioma do jogo em Inglês (English) na Steam / Rockstar Games Launcher.
 [/list]
 
 [h2]Como instalar[/h2]
@@ -30,51 +32,49 @@ Ele copia apenas os arquivos de textos e fontes da localização em português.
 [*]Feche o GTA IV e o Rockstar Games Launcher.
 [*]Baixe o instalador pela página do projeto.
 [*]Execute o Setup como Administrador.
-[*]Confirme a pasta do jogo (ele detecta automaticamente a pasta [b]GTAIV[/b]).
-[*]Clique em Instalar.
-[*]Abra o jogo pela Steam. A tradução já estará ativa no jogo base, TLAD e TBoGT.
+[*]Confirme a pasta do jogo (ele detecta automaticamente).
+[*]Clique em Instalar. O Setup confere os arquivos originais, cria o backup
+e aplica os patches.
+[*]Abra o jogo pela Steam.
 [/list]
 
 [h2]Como desinstalar / restaurar[/h2]
-[b]Painel de Controle → Programas e Recursos → “Tradução PT-BR - Grand Theft Auto IV”
-→ Desinstalar.[/b] O desinstalador restaura os arquivos originais salvos em backup.
+[b]Painel de Controle → Programas e Recursos → “Tradução PT-BR - Grand Theft
+Auto IV” → Desinstalar.[/b] O desinstalador restaura os arquivos originais.
 
 Também há o atalho [b]Desinstalar a tradução[/b] no Menu Iniciar, ou use
 “Verificar integridade dos arquivos” na Steam.
 
 [h2]O que foi traduzido[/h2]
 [list]
-[*]57.383 textos traduzidos nas três campanhas:
-  - Grand Theft Auto IV (jogo base): 34.106 textos
-  - The Lost and Damned: 10.272 textos
-  - The Ballad of Gay Tony: 13.005 textos
-[*]Menus, HUD, celular, sites/e-mails in-game, objetivos e legendas completas.
-[*]Fontes texturizadas (.wtd) adaptadas para acentuação em português.
+[*]57.383 textos: jogo base (34.106), TLAD (10.272) e TBoGT (13.005).
+[*]Menus, HUD, celular, internet in-game, e-mails, objetivos, legendas e cutscenes.
+[*]Fontes acentuadas (.wtd).
 [/list]
 
 [h2]Segurança e transparência[/h2]
 [list]
-[*]Instalador e código-fonte publicados junto do download.
+[*]Instalador, patches e código-fonte publicados junto do download.
 [*]SHA-256 disponível na página do projeto.
 [*]Instalador não assinado; baixe apenas pela página oficial.
-[*]Nenhum executável ou backup original do jogo é distribuído.
+[*]Nenhum arquivo original do jogo é distribuído.
 [/list]
 
 [h2]Observações[/h2]
 [list]
-[*]Mantenha o idioma do jogo em [b]Inglês[/b]; a tradução substitui o arquivo [i]american.gxt[/i].
 [*]Se a Steam atualizar o jogo e a tradução sumir, rode o Setup novamente.
-[*]“Verificar integridade” na Steam restaura os arquivos originais da Steam.
+[*]“Verificar integridade” na Steam baixa os arquivos originais.
+[*]Mantenha o idioma em Inglês para carregar o american.gxt traduzido.
 [/list]
 
 [h2]Créditos[/h2]
 [list]
-[*]Tradução original (GTA IV): [b]GTACentral / Afrânio Bezerra de Souza, Xaplef, Vinni e DJ Losada (Adrenaline)[/b].
-[*]Tradução das expansões (TLAD e TBoGT): [b]comunidade brasileira / GameVicio[/b].
-[*]Instalador, backup e restauração: [b]Vitor Vieira (vvieira22)[/b].
-[*]Grand Theft Auto IV © Rockstar Games / Take-Two Interactive. Todos os direitos reservados.
+[*]Tradução original: [b]GTACentral / Afrânio Bezerra, Xaplef, Vinni e DJ Losada[/b].
+[*]Expansões: [b]comunidade brasileira / GameVicio[/b].
+[*]Instalador, patches e backup: [b]Vitor Vieira (vvieira22)[/b].
+[*]Grand Theft Auto IV © Rockstar Games / Take-Two Interactive.
 [/list]
 
 [b]Palavras-chave:[/b] tradução, português, português do Brasil, PT-BR,
-Brasil, localização, Grand Theft Auto IV, GTA IV, GTA 4, Complete Edition,
-TLAD, TBoGT, EFLC, Steam, instalador, desinstalador.
+Brasil, localização, GTA IV, Grand Theft Auto IV, TLAD, TBoGT, Steam,
+instalador, desinstalador.

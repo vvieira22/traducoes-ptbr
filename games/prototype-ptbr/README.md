@@ -1,5 +1,7 @@
 # Prototype — Tradução PT-BR (Steam 2025)
 
+> **Resumo:** tradução portada para o build 19788432 via `deltas.bin`; o release não contém arquivos do jogo.
+
 Tradução em português do Brasil para o **update de 29/09/2025** do
 Prototype na Steam (build **19788432**). Inclui menus, HUD, objetivos,
 legendas de diálogo, cenas NIS e fontes com acentos.

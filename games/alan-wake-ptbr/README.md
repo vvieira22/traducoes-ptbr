@@ -1,5 +1,7 @@
 # Alan Wake — Tradução PT-BR (Steam)
 
+> **Resumo:** 5.549 textos em um language pack de ~1,1 MB, com backup e restauração; o release não inclui arquivos originais do jogo.
+
 Tradução em português do Brasil para o **Alan Wake** da Steam
 (AppID 108710). Inclui menus, HUD, objetivos, legendas de diálogo,
 manuscritos e mensagens de interface.

@@ -1,4 +1,4 @@
-# Grand Theft Auto IV: The Complete Edition PT-BR — v1.0
+# Grand Theft Auto IV: The Complete Edition PT-BR — v1.1
 
 Tradução PT-BR para o **Grand Theft Auto IV: The Complete Edition** da Steam
 (AppID 12210, build **14009960**), cobrindo o jogo base, *The Lost and Damned*
@@ -6,21 +6,23 @@ e *The Ballad of Gay Tony*.
 
 ## Destaques
 
+- **De ~10 MB de arquivos `.gxt`/`.wtd` inteiros para ~2 MB de patches
+  diferenciais.** O release não hospeda mais os arquivos do jogo; a tradução
+  final é idêntica.
 - **57.383 textos traduzidos** nas três campanhas (34.106 no jogo base +
   10.272 em TLAD + 13.005 em TBoGT) + **5 dicionários de fontes acentuadas**.
-- O **Setup aplica a tradução diretamente**; não abre uma segunda janela.
+- O **Setup aplica os patches diretamente**; não abre uma segunda janela.
 - **Desinstalador no Painel de Controle** que restaura os arquivos originais.
+- Verificação de SHA-256 dos 8 arquivos originais antes de aplicar.
 - Detecção automática da pasta do jogo pela Steam (AppID 12210), aceitando
   tanto a pasta `Grand Theft Auto IV` quanto a subpasta `GTAIV`.
-- Backup local verificável por SHA-256 (evita sobrescrever o backup caso o
-  usuário reinstale por cima de arquivos já traduzidos).
 - Visual escuro com a arte oficial dos três protagonistas e créditos aos
   autores originais.
 
 ## Assets
 
-- `Instalar_Traducao_GTA_IV_PTBR_Setup.exe` — instalador (4,8 MB)
-- `Traducao_GTA_IV_PTBR_v1.0_Source.zip` — código-fonte, dados e imagens
+- `Instalar_Traducao_GTA_IV_PTBR_Setup.exe` — instalador (5,3 MB)
+- `Traducao_GTA_IV_PTBR_v1.1_Source.zip` — código-fonte, patches e imagens
   (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
 - `LEIA-ME.txt` — instruções
@@ -29,8 +31,8 @@ e *The Ballad of Gay Tony*.
 ## Hashes
 
 ```
-FBAD23E44C4D6CDE1FBEBDF900253EEA2011E49F4B599962066C99B6399DF01D  Instalar_Traducao_GTA_IV_PTBR_Setup.exe
-40DFD531AF68C226A2944A508B554DDEFC0C0FB331B2A99253324D72FB9E8D18  Traducao_GTA_IV_PTBR_v1.0_Source.zip
+86D654EF81BEF7AFB8082BACF20DFB5001C1011239BE8CD531C9B484048E79B9  Instalar_Traducao_GTA_IV_PTBR_Setup.exe
+7506312C4BE0D3ECDCA73CB30CBD7E57931AB227D36FC2F7E84C217A957A3EF7  Traducao_GTA_IV_PTBR_v1.1_Source.zip
 ```
 
 ## Requisitos
@@ -39,20 +41,22 @@ FBAD23E44C4D6CDE1FBEBDF900253EEA2011E49F4B599962066C99B6399DF01D  Instalar_Tradu
 - Grand Theft Auto IV: The Complete Edition na Steam (AppID 12210, build 14009960)
 - Idioma do jogo em Inglês (English)
 - Executar como Administrador
+- Cerca de 50 MB livres durante a instalação
 
 ## Créditos
 
 Tradução original (GTA IV): **GTACentral / Afrânio Bezerra de Souza, Xaplef,
 Vinni e DJ Losada (Adrenaline)**.
 Tradução das expansões (TLAD e TBoGT): **comunidade brasileira / GameVicio**.
-Instalador, backup e restauração: comunidade / Vitor Vieira (vvieira22).
+Instalador, patches e backup: comunidade / Vitor Vieira (vvieira22).
 Grand Theft Auto IV © Rockstar Games / Take-Two Interactive.
 
 ## Notas
 
-- O instalador não distribui arquivos originais de backup do jogo; copia
-  apenas os arquivos de localização em português.
-- Os arquivos substituídos são salvos em backup local e restaurados na
-  desinstalação.
+- O instalador contém apenas os patches de diferença (~2 MB); os arquivos
+  originais são usados como base e copiados para backup.
+- Os patches só são aplicados se o SHA-256 dos 8 arquivos originais bater com
+  o build 14009960.
+- Os arquivos substituídos são restaurados na desinstalação.
 - Verificar integridade na Steam desfaz a tradução.
-- Instalador não assinado; fonte disponível para auditoria.
+- Instalador não assinado; fonte e patches disponíveis para auditoria.
