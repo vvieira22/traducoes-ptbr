@@ -1,6 +1,6 @@
 # Fahrenheit: Indigo Prophecy Remastered — Tradução PT-BR (Steam)
 
-> **Resumo:** de 2,66 GB de BigFiles para ~2,3 MB de patches; o Setup aplica em segundos e restaura os originais.
+> **Resumo:** de 2,66 GB da tradução original para um instalador de 4,8 MB (2,3 MB de patches) — cerca de 550× menor.
 
 Tradução em português do Brasil para o **Fahrenheit: Indigo Prophecy
 Remastered** da Steam (AppID 312840). Inclui textos, legendas, menus,

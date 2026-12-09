@@ -11,7 +11,7 @@
       "language": "pt-BR",
       "version": "1.1",
       "status": "available",
-      "summary": "Menus, HUD, legendas e NIS; instalador por diferenças (deltas.bin), sem arquivos do jogo.",
+      "summary": "Menus, HUD, objetivos, legendas de diálogo, cenas NIS e fontes com acentos.",
       "credits": "Central de Traduções / GameVicio",
       "tags": [
         "ação",
@@ -35,7 +35,8 @@
         "games/prototype-ptbr/screenshots/02_menu.png",
         "games/prototype-ptbr/screenshots/03_video.png",
         "games/prototype-ptbr/screenshots/04_carregar.png"
-      ]
+      ],
+      "highlight": "Instalador por diferenças: nenhum arquivo do jogo no release."
     },
     {
       "id": "alan-wake-ptbr",
@@ -45,7 +46,7 @@
       "language": "pt-BR",
       "version": "1.0",
       "status": "available",
-      "summary": "5.549 textos em language pack de ~1,1 MB, com backup/restauração; sem arquivos originais do jogo.",
+      "summary": "Menus, HUD, objetivos, legendas, manuscritos e interface.",
       "credits": "Tribo Gamer Brasil",
       "tags": [
         "ação",
@@ -66,7 +67,8 @@
       "manifest": "games/alan-wake-ptbr/manifest.json",
       "screenshots": [
         "games/alan-wake-ptbr/screenshots/00_capa_limpa.png"
-      ]
+      ],
+      "highlight": "Language pack de 5.549 textos em apenas ~1,1 MB."
     },
     {
       "id": "gta-iv-ptbr",
@@ -76,7 +78,7 @@
       "language": "pt-BR",
       "version": "1.1",
       "status": "available",
-      "summary": "Jogo base, TLAD e TBoGT: de ~10 MB de arquivos para ~2 MB de patches diferenciais.",
+      "summary": "Jogo base, The Lost and Damned e The Ballad of Gay Tony: menus, celular, internet, legendas e fontes.",
       "credits": "GTACentral / Afrânio Bezerra, Xaplef e comunidade",
       "tags": [
         "ação",
@@ -97,7 +99,8 @@
       "manifest": "games/gta-iv-ptbr/manifest.json",
       "screenshots": [
         "games/gta-iv-ptbr/screenshots/00_capa_limpa.png"
-      ]
+      ],
+      "highlight": "De ~10 MB de arquivos do jogo para ~2 MB de patches diferenciais."
     },
     {
       "id": "fahrenheit-ptbr",
@@ -107,7 +110,7 @@
       "language": "pt-BR",
       "version": "1.0",
       "status": "available",
-      "summary": "De 2,66 GB de BigFiles para ~2,3 MB de patches; textos, legendas e interface.",
+      "summary": "Textos, legendas, menus e interface, com backup e restauração dos originais.",
       "credits": "Tribo Gamer / Roberto Vinicius (2012) • Port: _RyanRafael (2023)",
       "tags": [
         "ação",
@@ -128,7 +131,8 @@
       "manifest": "games/fahrenheit-ptbr/manifest.json",
       "screenshots": [
         "games/fahrenheit-ptbr/screenshots/00_capa_limpa.png"
-      ]
+      ],
+      "highlight": "De 2,66 GB da tradução original para um instalador de 4,8 MB — cerca de 550× menor."
     }
   ]
 }

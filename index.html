@@ -68,6 +68,11 @@
     font-size: 12px;
   }
   .summary { margin: 12px 0 14px; color: #d7dce6; }
+  .highlight {
+    margin: 12px 0 0; padding: 9px 12px; border-left: 3px solid var(--accent);
+    background: rgba(230, 57, 70, .10); color: #ffd9dc; font-weight: 600;
+    border-radius: 6px;
+  }
   .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
   .btn {
     display: inline-block; padding: 10px 14px; border-radius: 10px;
@@ -162,6 +167,7 @@ function render() {
             <span>v${esc(g.version)}</span>
             <span>${esc(g.language)}</span>
           </div>
+          ${g.highlight ? `<p class="highlight">${esc(g.highlight)}</p>` : ""}
           <p class="summary">${esc(g.summary || "")}</p>
           <div class="meta">
             ${(g.tags||[]).map(t => `<span>#${esc(t)}</span>`).join(" ")}
