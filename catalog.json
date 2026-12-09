@@ -146,7 +146,7 @@
       "language": "pt-BR",
       "version": "1.1",
       "status": "available",
-      "summary": "Menus de pausa/opções/controles/saves e legendas (8.092 textos); launcher e menu principal permanecem em inglês.",
+      "summary": "Menus de pausa/opções/controles/saves e legendas (8.092 textos); launcher e menu principal permanecem em inglês, por motivos de DRM. Em caso de crash ao iniciar, habilite o V-Sync.",
       "credits": "Central de Traduções / GameVicio • port para Steam: comunidade",
       "tags": [
         "ação",

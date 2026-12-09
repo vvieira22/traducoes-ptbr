@@ -5,6 +5,10 @@
 > de pausa/opções/controles/saves e 8.092 legendas/diálogos em português,
 > aplicados como **patches diferenciais de ~1,9 MB**, sem distribuir arquivos
 > do jogo.
+>
+> **Launcher e menu principal permanecem em inglês, por motivos de DRM.**
+>
+> **Em caso de crash ao iniciar, habilite o V-Sync.**
 
 ## Downloads
 

@@ -17,6 +17,10 @@
 
 ## Limitações e aviso
 
+**Launcher e menu principal permanecem em inglês, por motivos de DRM.**
+
+**Em caso de crash ao iniciar, habilite o V-Sync.**
+
 - **Launcher da Ubisoft** (`Launch the game` / `Settings` / `Quit`) é um
   programa separado do jogo e **permanece em inglês**.
 - **Menu principal** (`MAIN MENU` / `NEW GAME` / `LOAD GAME` / `OPTIONS` /
