@@ -1,0 +1,58 @@
+{
+  "id": "gta-iv-ptbr",
+  "name": "Grand Theft Auto IV: The Complete Edition",
+  "steam_appid": 12210,
+  "game_build": "14009960",
+  "language": "pt-BR",
+  "version": "1.0",
+  "status": "available",
+  "files_translated": 8,
+  "texts_translated": 57383,
+  "installer": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.0/Instalar_Traducao_GTA_IV_PTBR_Setup.exe",
+    "sha256": "FBAD23E44C4D6CDE1FBEBDF900253EEA2011E49F4B599962066C99B6399DF01D",
+    "size": 4999942,
+    "type": "inno-setup"
+  },
+  "source": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.0/Traducao_GTA_IV_PTBR_v1.0_Source.zip",
+    "sha256": "40DFD531AF68C226A2944A508B554DDEFC0C0FB331B2A99253324D72FB9E8D18",
+    "size": 3356051
+  },
+  "uninstall": {
+    "method": "inno-setup",
+    "restores_originals": true,
+    "panel": "Painel de Controle > Programas e Recursos > Tradução PT-BR - Grand Theft Auto IV"
+  },
+  "requirements": [
+    "Windows 10/11 64 bits",
+    "Grand Theft Auto IV: The Complete Edition na Steam (AppID 12210, build 14009960)",
+    "Idioma do jogo mantido em Inglês (English) na Steam / Rockstar Games Launcher",
+    "Executar o instalador como Administrador"
+  ],
+  "credits": {
+    "original_translation": "GTACentral / Afrânio Bezerra de Souza, Xaplef, Vinni, DJ Losada (Adrenaline) e comunidade / GameVicio (TLAD/TBoGT)",
+    "adaptation": "comunidade / Vitor Vieira (vvieira22)",
+    "game": "Grand Theft Auto IV: The Complete Edition © Rockstar Games / Take-Two Interactive"
+  },
+  "notes": [
+    "O instalador não contém arquivos originais de backup do jogo; copia apenas os arquivos de textos (.gxt) e fontes (.wtd) em português.",
+    "Cobre o jogo base (34.106 textos), The Lost and Damned (10.272 textos) e The Ballad of Gay Tony (13.005 textos).",
+    "Os arquivos originais são verificados por SHA-256, salvos em backup local e restaurados na desinstalação.",
+    "Mantenha o idioma do jogo em Inglês (English) para que o american.gxt traduzido seja carregado.",
+    "Verificar integridade na Steam desfaz a tradução; rode o Setup novamente.",
+    "Instalador não assinado; o código-fonte está disponível para auditoria."
+  ],
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2026-12-09",
+      "changes": [
+        "Instalador Inno Setup unificado para GTA IV: The Complete Edition (jogo base + TLAD + TBoGT).",
+        "Detecção automática da pasta do jogo pela Steam (AppID 12210), reconhecendo tanto a pasta raiz quanto a subpasta GTAIV.",
+        "Backup local verificável por SHA-256 e restauração segura na desinstalação.",
+        "Página no catálogo, guia da Steam e código-fonte publicados."
+      ]
+    }
+  ]
+}

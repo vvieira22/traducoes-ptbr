@@ -6,7 +6,8 @@ descoberta e a instalação segura de traduções, sem distribuir arquivos dos
 jogos.
 
 > **Status:** repositório em preparação. Traduções disponíveis para **Prototype**
-> (Steam, build 19788432) e **Alan Wake** (Steam, AppID 108710).
+> (Steam, build 19788432), **Alan Wake** (Steam, AppID 108710) e
+> **Grand Theft Auto IV: The Complete Edition** (Steam, AppID 12210).
 
 ## Traduções disponíveis
 
@@ -14,6 +15,7 @@ jogos.
 |------|-------------|-------|--------|--------|
 | [Prototype](games/prototype-ptbr/README.md) | 10150 | 19788432 | 1.1 | Disponível |
 | [Alan Wake](games/alan-wake-ptbr/README.md) | 108710 | 14596864 | 1.0 | Disponível |
+| [Grand Theft Auto IV: The Complete Edition](games/gta-iv-ptbr/README.md) | 12210 | 14009960 | 1.0 | Disponível |
 
 ## Como instalar uma tradução
 
