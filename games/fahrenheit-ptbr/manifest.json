@@ -1,0 +1,62 @@
+{
+  "id": "fahrenheit-ptbr",
+  "name": "Fahrenheit: Indigo Prophecy Remastered",
+  "steam_appid": 312840,
+  "game_build": "1134738",
+  "game_build_date": "2020-07-18",
+  "language": "pt-BR",
+  "version": "1.0",
+  "status": "available",
+  "patches": 4,
+  "patch_total_size": 2359741,
+  "override_size": 41950,
+  "installer": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe",
+    "sha256": "5D3A27299C8FF441197B9F6CB7B4E758C6CDC7280780A6CA2767B135132A4320",
+    "size": 4788094,
+    "type": "inno-setup"
+  },
+  "source": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Traducao_Fahrenheit_PTBR_v1.0_Source.zip",
+    "sha256": "0E60D9260B9878BD2FA20B89F4DFDF4DBE6DC67B7B7939919EA36FF96654D520",
+    "size": 2587375
+  },
+  "uninstall": {
+    "method": "inno-setup",
+    "restores_originals": true,
+    "panel": "Painel de Controle > Programas e Recursos > Tradução PT-BR - Fahrenheit Indigo Prophecy Remastered"
+  },
+  "requirements": [
+    "Windows 10/11 64 bits",
+    "Fahrenheit: Indigo Prophecy Remastered na Steam (AppID 312840), build 1134738",
+    "Executar o instalador como Administrador",
+    "Cerca de 5 GB livres durante a instalação (backup + temporário)"
+  ],
+  "credits": {
+    "original_translation": "Tribo Gamer / Roberto Vinicius (2012)",
+    "remastered_port": "_RyanRafael (2023)",
+    "adaptation": "comunidade",
+    "game": "Fahrenheit: Indigo Prophecy Remastered © Quantic Dream / Aspyr Media"
+  },
+  "notes": [
+    "O instalador contém apenas patches diferenciais (~2,3 MB) e o override.txt traduzido.",
+    "Os arquivos originais são usados como base e copiados para backup antes da alteração.",
+    "Os patches só são aplicados se o SHA-256 dos 4 BigFile_PC originais bater com o build 1134738.",
+    "O desinstalador restaura os arquivos originais a partir do backup.",
+    "Verificar integridade na Steam desfaz a tradução; rode o Setup novamente.",
+    "Instalador não assinado; o código-fonte e os patches estão disponíveis para auditoria."
+  ],
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2026-12-09",
+      "changes": [
+        "Porte da tradução da Tribo Gamer (2012) e do port de _RyanRafael (2023) para instalador Inno Setup.",
+        "Patches zstd --patch-from gerados contra o build 1134738 do Remastered.",
+        "Detecção automática da pasta Kelvin pela Steam (AppID 312840).",
+        "Backup e restauração dos arquivos originais na desinstalação.",
+        "Página no catálogo, guia da Steam e código-fonte publicados."
+      ]
+    }
+  ]
+}

@@ -98,6 +98,37 @@
       "screenshots": [
         "games/gta-iv-ptbr/screenshots/00_capa.png"
       ]
+    },
+    {
+      "id": "fahrenheit-ptbr",
+      "name": "Fahrenheit: Indigo Prophecy Remastered",
+      "steam_appid": 312840,
+      "build": "1134738",
+      "language": "pt-BR",
+      "version": "1.0",
+      "status": "available",
+      "summary": "Textos, legendas, menus e interface via patches diferenciais, com backup e restauração dos originais.",
+      "credits": "Tribo Gamer / Roberto Vinicius (2012) • Port: _RyanRafael (2023)",
+      "tags": [
+        "ação",
+        "aventura",
+        "steam"
+      ],
+      "installer": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe",
+        "sha256": "5D3A27299C8FF441197B9F6CB7B4E758C6CDC7280780A6CA2767B135132A4320",
+        "size": 4788094,
+        "type": "inno-setup"
+      },
+      "source": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Traducao_Fahrenheit_PTBR_v1.0_Source.zip",
+        "sha256": "0E60D9260B9878BD2FA20B89F4DFDF4DBE6DC67B7B7939919EA36FF96654D520",
+        "size": 2587375
+      },
+      "manifest": "games/fahrenheit-ptbr/manifest.json",
+      "screenshots": [
+        "games/fahrenheit-ptbr/screenshots/00_capa.png"
+      ]
     }
   ]
 }
