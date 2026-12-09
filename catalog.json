@@ -11,7 +11,7 @@
       "language": "pt-BR",
       "version": "1.1",
       "status": "available",
-      "summary": "Menus, HUD, objetivos, legendas de diálogo, cenas NIS e fontes com acentos.",
+      "summary": "Menus, HUD, legendas e NIS; instalador por diferenças (deltas.bin), sem arquivos do jogo.",
       "credits": "Central de Traduções / GameVicio",
       "tags": [
         "ação",
@@ -45,7 +45,7 @@
       "language": "pt-BR",
       "version": "1.0",
       "status": "available",
-      "summary": "Menus, HUD, objetivos, legendas, manuscritos e interface com backup e restauração dos originais.",
+      "summary": "5.549 textos em language pack de ~1,1 MB, com backup/restauração; sem arquivos originais do jogo.",
       "credits": "Tribo Gamer Brasil",
       "tags": [
         "ação",
@@ -76,7 +76,7 @@
       "language": "pt-BR",
       "version": "1.1",
       "status": "available",
-      "summary": "Jogo base, TLAD e TBoGT: menus, celular, internet, legendas e fontes. Agora em patches diferenciais de ~2 MB.",
+      "summary": "Jogo base, TLAD e TBoGT: de ~10 MB de arquivos para ~2 MB de patches diferenciais.",
       "credits": "GTACentral / Afrânio Bezerra, Xaplef e comunidade",
       "tags": [
         "ação",
@@ -107,7 +107,7 @@
       "language": "pt-BR",
       "version": "1.0",
       "status": "available",
-      "summary": "Textos, legendas, menus e interface via patches diferenciais, com backup e restauração dos originais.",
+      "summary": "De 2,66 GB de BigFiles para ~2,3 MB de patches; textos, legendas e interface.",
       "credits": "Tribo Gamer / Roberto Vinicius (2012) • Port: _RyanRafael (2023)",
       "tags": [
         "ação",
