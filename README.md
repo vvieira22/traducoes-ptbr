@@ -7,8 +7,9 @@ jogos.
 
 > **Status:** repositório em preparação. Traduções disponíveis para **Prototype**
 > (Steam, build 19788432), **Alan Wake** (Steam, AppID 108710),
-> **Grand Theft Auto IV: The Complete Edition** (Steam, AppID 12210) e
-> **Fahrenheit: Indigo Prophecy Remastered** (Steam, AppID 312840).
+> **Grand Theft Auto IV: The Complete Edition** (Steam, AppID 12210),
+> **Fahrenheit: Indigo Prophecy Remastered** (Steam, AppID 312840) e
+> **Prince of Persia (2008)** (Steam, AppID 19980).
 
 ## Traduções disponíveis
 
@@ -18,6 +19,7 @@ jogos.
 | [Alan Wake](games/alan-wake-ptbr/README.md) | 108710 | 14596864 | 1.0 | Disponível |
 | [Grand Theft Auto IV: The Complete Edition](games/gta-iv-ptbr/README.md) | 12210 | 14009960 | 1.1 | Disponível |
 | [Fahrenheit: Indigo Prophecy Remastered](games/fahrenheit-ptbr/README.md) | 312840 | 1134738 | 1.1 | Disponível |
+| [Prince of Persia (2008)](games/prince-of-persia-2008-ptbr/README.md) | 19980 | 604 | 1.1 | Disponível |
 
 ## Como instalar uma tradução
 
@@ -95,7 +97,7 @@ gratuitos, publicados com SHA-256 e código-fonte para auditoria.
 ## Aviso
 
 Projeto **não oficial**, sem afiliação com Valve/Steam, Rockstar/Take-Two,
-Remedy, Quantic Dream, Aspyr ou demais publishers. Jogos, marcas e artes
+Remedy, Quantic Dream, Aspyr, Ubisoft ou demais publishers. Jogos, marcas e artes
 pertencem aos seus respectivos donos. As traduções são obras derivadas não
 comerciais da comunidade; os créditos originais ficam em cada manifesto.
 

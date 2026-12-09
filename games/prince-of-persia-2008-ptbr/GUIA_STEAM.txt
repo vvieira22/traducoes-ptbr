@@ -1,0 +1,46 @@
+[h1]Tradução PT-BR — Prince of Persia (2008)[/h1]
+
+[b]Versão:[/b] 1.1
+[b]Plataforma:[/b] Steam (AppID 19980)
+[b]Idioma:[/b] Português do Brasil (textos e legendas)
+[b]Áudio:[/b] original em inglês
+
+[h2]Sobre[/h2]
+Port da tradução brasileira originalmente feita para a versão GOG,
+reconstruída a partir do pacote da Central de Traduções/GameVicio e
+reaplicada sobre os arquivos do build atual da Steam.
+
+[h2]O que é traduzido[/h2]
+[list]
+[*]Menus, interface e opções
+[*]Legendas e diálogos (8.092 textos)
+[*]Textos de carregamento e dicas
+[/list]
+
+[h2]Como instalar[/h2]
+[list=1]
+[*]Feche o jogo (e a Steam, se possível).
+[*]Execute o instalador como Administrador.
+[*]Confirme a pasta do jogo (a Steam é detectada automaticamente).
+[*]Aguarde a validação, o backup e a aplicação dos patches.
+[/list]
+
+O instalador valida o SHA-256 dos arquivos originais antes de alterar
+qualquer coisa. Se o jogo tiver sido atualizado, ele avisa e não modifica
+nada.
+
+[h2]Desinstalar[/h2]
+Painel de Controle > Programas e Recursos > "Tradução PT-BR - Prince of
+Persia (2008)". O desinstalador restaura os arquivos originais.
+
+[h2]Observações[/h2]
+[list]
+[*]"Verificar integridade dos arquivos" na Steam desfaz a tradução.
+[*]Nenhum arquivo completo do jogo é distribuído: apenas diferenças.
+[*]Projeto gratuito, sem anúncios ou monetização.
+[/list]
+
+[h2]Créditos[/h2]
+Tradução original: Central de Traduções / GameVicio.
+Port para o build da Steam, patches e instalador: comunidade.
+Prince of Persia (2008) © Ubisoft Entertainment.

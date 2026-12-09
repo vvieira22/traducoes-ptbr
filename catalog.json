@@ -137,6 +137,39 @@
       ],
       "highlight": "De 2,66 GB da tradução original para um instalador de 4,9 MB — cerca de 500× menor.",
       "platform": "steam"
+    },
+    {
+      "id": "prince-of-persia-2008-ptbr",
+      "name": "Prince of Persia (2008)",
+      "steam_appid": 19980,
+      "build": "604",
+      "language": "pt-BR",
+      "version": "1.1",
+      "status": "available",
+      "summary": "Menus, interface, legendas e diálogos (8.092 textos), com áudio original em inglês.",
+      "credits": "Central de Traduções / GameVicio • port para Steam: comunidade",
+      "tags": [
+        "ação",
+        "aventura",
+        "steam"
+      ],
+      "installer": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
+        "sha256": "E6A46CFA64B38426185B1EF347896EC9BF57ABC7A9DDE5F997F48F92C76FC8D2",
+        "size": 4942238,
+        "type": "inno-setup"
+      },
+      "source": {
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip",
+        "sha256": "D9F9B7D3FABCEF5853B6812E3D1DDB234FA8056EA1415A893D7B2673CC3DAD04",
+        "size": 3589354
+      },
+      "manifest": "games/prince-of-persia-2008-ptbr/manifest.json",
+      "screenshots": [
+        "games/prince-of-persia-2008-ptbr/screenshots/00_capa_limpa.png"
+      ],
+      "highlight": "Tradução feita para o GOG portada para a Steam em patches de ~1,9 MB.",
+      "platform": "steam"
     }
   ]
 }
