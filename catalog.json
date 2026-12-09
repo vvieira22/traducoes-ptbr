@@ -65,7 +65,7 @@
       },
       "manifest": "games/alan-wake-ptbr/manifest.json",
       "screenshots": [
-        "games/alan-wake-ptbr/screenshots/00_capa.png"
+        "games/alan-wake-ptbr/screenshots/00_capa_limpa.png"
       ]
     },
     {
@@ -96,7 +96,7 @@
       },
       "manifest": "games/gta-iv-ptbr/manifest.json",
       "screenshots": [
-        "games/gta-iv-ptbr/screenshots/00_capa.png"
+        "games/gta-iv-ptbr/screenshots/00_capa_limpa.png"
       ]
     },
     {
@@ -127,7 +127,7 @@
       },
       "manifest": "games/fahrenheit-ptbr/manifest.json",
       "screenshots": [
-        "games/fahrenheit-ptbr/screenshots/00_capa.png"
+        "games/fahrenheit-ptbr/screenshots/00_capa_limpa.png"
       ]
     }
   ]

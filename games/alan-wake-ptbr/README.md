@@ -12,7 +12,7 @@ manuscritos e mensagens de interface.
 - **Textos traduzidos:** 5.549
 - **Compatibilidade:** versões 1.00 a 1.06 e versão atual da Steam
 
-![Capa](screenshots/00_capa.png)
+![Capa](screenshots/00_capa_limpa.png)
 
 ## Download
 

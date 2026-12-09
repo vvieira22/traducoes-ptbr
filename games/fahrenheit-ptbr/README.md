@@ -13,7 +13,7 @@ objetivos e interface.
 - **Tamanho dos patches:** ~2,3 MB
 - **Backup durante a instalação:** ~2,6 GB
 
-![Capa](screenshots/00_capa.png)
+![Capa](screenshots/00_capa_limpa.png)
 
 ## Download
 

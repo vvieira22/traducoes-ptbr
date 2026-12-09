@@ -26,7 +26,7 @@ e *The Ballad of Gay Tony*.
   (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
 - `LEIA-ME.txt` — instruções
-- `screenshots/00_capa.png` — capa
+- `screenshots/00_capa_limpa.png` — capa
 
 ## Hashes
 

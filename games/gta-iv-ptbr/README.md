@@ -14,7 +14,7 @@ diálogos e fontes com acentos.
 - **Textos traduzidos:** 57.383 (34.106 no jogo base + 10.272 em TLAD + 13.005 em TBoGT)
 - **Formato:** 8 patches `zstd --patch-from` (~2 MB) sobre os arquivos originais
 
-![Capa](screenshots/00_capa.png)
+![Capa](screenshots/00_capa_limpa.png)
 
 ## Download
 
