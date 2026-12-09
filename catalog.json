@@ -161,8 +161,8 @@
       },
       "source": {
         "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip",
-        "sha256": "A0C25813D4F3AAB6BE7F6A4F0D365660092598440E96DA770C37B23FDEBE8EEA",
-        "size": 2562136
+        "sha256": "3718FFAEC94E12DCC890397315282482C3B4D952E4714AE75BAB0103DC234D1C",
+        "size": 2562115
       },
       "manifest": "games/prince-of-persia-2008-ptbr/manifest.json",
       "screenshots": [

@@ -11,7 +11,7 @@
 | Arquivo | Tamanho | SHA-256 |
 |---------|---------|---------|
 | [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `ED5EDD69C45DB748017F4272E2ACCAC3F34C063C1EF690A5C5A8D0DC08C7111C` |
-| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip) | 2,56 MB | `A0C25813D4F3AAB6BE7F6A4F0D365660092598440E96DA770C37B23FDEBE8EEA` |
+| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip) | 2,56 MB | `3718FFAEC94E12DCC890397315282482C3B4D952E4714AE75BAB0103DC234D1C` |
 
 Confira também o `SHA256SUMS.txt` do release.
 
