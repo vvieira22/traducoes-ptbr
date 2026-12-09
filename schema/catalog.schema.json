@@ -22,6 +22,8 @@
           "version": { "type": "string" },
           "status": { "enum": ["available", "beta", "planned", "deprecated"] },
           "summary": { "type": "string" },
+          "highlight": { "type": "string" },
+          "platform": { "type": "string" },
           "credits": { "type": "string" },
           "tags": { "type": "array", "items": { "type": "string" } },
           "installer": { "$ref": "#/definitions/artifact" },

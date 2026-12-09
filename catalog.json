@@ -36,7 +36,8 @@
         "games/prototype-ptbr/screenshots/03_video.png",
         "games/prototype-ptbr/screenshots/04_carregar.png"
       ],
-      "highlight": "Instalador por diferenças: nenhum arquivo do jogo no release."
+      "highlight": "Tradução atualizada para a versão mais recente da Steam.",
+      "platform": "steam"
     },
     {
       "id": "alan-wake-ptbr",
@@ -68,7 +69,8 @@
       "screenshots": [
         "games/alan-wake-ptbr/screenshots/00_capa_limpa.png"
       ],
-      "highlight": "Language pack de 5.549 textos em apenas ~1,1 MB."
+      "highlight": "Language pack de 5.549 textos em apenas ~1,1 MB.",
+      "platform": "steam"
     },
     {
       "id": "gta-iv-ptbr",
@@ -100,7 +102,8 @@
       "screenshots": [
         "games/gta-iv-ptbr/screenshots/00_capa_limpa.png"
       ],
-      "highlight": "De ~10 MB de arquivos do jogo para ~2 MB de patches diferenciais."
+      "highlight": "De ~10 MB de arquivos do jogo para ~2 MB de patches diferenciais.",
+      "platform": "steam"
     },
     {
       "id": "fahrenheit-ptbr",
@@ -132,7 +135,8 @@
       "screenshots": [
         "games/fahrenheit-ptbr/screenshots/00_capa_limpa.png"
       ],
-      "highlight": "De 2,66 GB da tradução original para um instalador de 4,6 MB — cerca de 550× menor."
+      "highlight": "De 2,66 GB da tradução original para um instalador de 4,6 MB — cerca de 550× menor.",
+      "platform": "steam"
     }
   ]
 }
