@@ -10,14 +10,14 @@
   "texts_translated": 5549,
   "installer": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
-    "sha256": "88BD3B695935D99B6A69A1DDACDA3D4DB6AEE19D1774D486A7BCCC268666AA6C",
-    "size": 2806356,
+    "sha256": "687DB81771C8E46D0EA569F6965D500ABCC57F175B705399008BA0456EB94FBE",
+    "size": 2900334,
     "type": "inno-setup"
   },
   "source": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Traducao_Alan_Wake_PTBR_v1.0_Source.zip",
-    "sha256": "FD603B654B60DABD24BAD8FAA9269639C557C246D98BABC4D18AA185DCD518C4",
-    "size": 401634
+    "sha256": "F48BB41E42D3300272D3CFF24244417AF83508C5309510B66188EDA09C0652A9",
+    "size": 432421
   },
   "uninstall": {
     "method": "inno-setup",

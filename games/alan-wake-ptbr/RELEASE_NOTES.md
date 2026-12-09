@@ -15,7 +15,7 @@ a versão atual do jogo.
 
 ## Assets
 
-- `Instalar_Traducao_Alan_Wake_PTBR_Setup.exe` — instalador (2,8 MB)
+- `Instalar_Traducao_Alan_Wake_PTBR_Setup.exe` — instalador (2,9 MB)
 - `Traducao_Alan_Wake_PTBR_v1.0_Source.zip` — código-fonte, dados e imagens
   (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
@@ -25,8 +25,8 @@ a versão atual do jogo.
 ## Hashes
 
 ```
-88BD3B695935D99B6A69A1DDACDA3D4DB6AEE19D1774D486A7BCCC268666AA6C  Instalar_Traducao_Alan_Wake_PTBR_Setup.exe
-FD603B654B60DABD24BAD8FAA9269639C557C246D98BABC4D18AA185DCD518C4  Traducao_Alan_Wake_PTBR_v1.0_Source.zip
+687DB81771C8E46D0EA569F6965D500ABCC57F175B705399008BA0456EB94FBE  Instalar_Traducao_Alan_Wake_PTBR_Setup.exe
+F48BB41E42D3300272D3CFF24244417AF83508C5309510B66188EDA09C0652A9  Traducao_Alan_Wake_PTBR_v1.0_Source.zip
 ```
 
 ## Requisitos
