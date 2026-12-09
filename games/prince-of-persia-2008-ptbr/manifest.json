@@ -43,7 +43,7 @@
   "notes": [
     "O instalador não distribui arquivos completos do jogo; aplica apenas patches diferenciais (zstd) sobre os arquivos originais.",
     "O SHA-256 dos arquivos originais é validado antes de qualquer alteração; um jogo atualizado pela Steam é recusado com aviso.",
-    "Menus de pausa, opções, controles, saves, dicas e legendas ficam em português; o menu principal (MAIN MENU / NEW GAME / LOAD GAME) é desenhado pelo jogo fora do pacote de localização e permanece em inglês.",
+    "Menus de pausa, opções, controles, saves, dicas e legendas ficam em português; o menu principal (MAIN MENU / NEW GAME / LOAD GAME), títulos de carregamento e alguns avisos (ex.: confirmação de sair) são desenhados pelo jogo fora do pacote de localização e permanecem em inglês.",
     "O instalador ativa o V-Sync no registro do jogo; essa é a correção conhecida para o travamento no carregamento ao iniciar um New Game. Se ainda travar, limite o processo a 1 núcleo de CPU no Gerenciador de Tarefas.",
     "Backup automático dos originais em <instalação>\\backup; a desinstalação restaura apenas se o arquivo atual ainda for o traduzido.",
     "Verificar integridade na Steam desfaz a tradução; execute o Setup novamente para reaplicar.",

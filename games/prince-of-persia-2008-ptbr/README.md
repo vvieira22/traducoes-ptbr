@@ -44,9 +44,10 @@ o traduzido**. Se a Steam atualizou o jogo, os arquivos dela são preservados.
 
 ## Observações
 
-- **Menu principal** (`MAIN MENU` / `NEW GAME` / `LOAD GAME`) é desenhado
-  pelo próprio jogo fora do pacote de localização e permanece em inglês.
-  Pausa, opções, controles, saves, dicas e legendas ficam em português.
+- **Menu principal** (`MAIN MENU` / `NEW GAME` / `LOAD GAME`), títulos de
+  carregamento e alguns avisos (ex.: confirmação de sair) são desenhados pelo
+  próprio jogo fora do pacote de localização e permanecem em inglês. Pausa,
+  opções, controles, saves, dicas e legendas ficam em português.
 - O instalador **ativa o V-Sync**; essa é a correção conhecida para o
   travamento no carregamento ao iniciar um New Game. Se ainda travar, limite
   o processo a 1 núcleo de CPU no Gerenciador de Tarefas.

@@ -6,8 +6,9 @@
   funcionava no build atual da Steam. Esta versão reconstrói os pacotes de
   localização na estrutura exata do build da Steam.
 - **Menus de pausa/opções/controles, saves, dicas e 8.092 legendas/diálogos**
-  em português. O menu principal (`MAIN MENU` / `NEW GAME` / `LOAD GAME`) é
-  desenhado pelo jogo fora do pacote de localização e permanece em inglês.
+  em português. O menu principal (`MAIN MENU` / `NEW GAME` / `LOAD GAME`),
+  títulos de carregamento e alguns avisos (ex.: confirmação de sair) são
+  desenhados pelo jogo fora do pacote de localização e permanecem em inglês.
 - **Patches diferenciais**: ~1,9 MB para dois arquivos que somam ~1,31 GB,
   sem distribuir nenhum arquivo completo do jogo.
 - **Instalador auditável**: detecta a Steam (AppID 19980), valida SHA-256 dos
