@@ -11,6 +11,9 @@
    - instalador (`.exe` ou `.zip`);
    - código-fonte;
    - `SHA256SUMS.txt`.
+   Para arquivos que substituem dados do jogo, o release deve conter apenas
+   os **patches/deltas** (ex.: `zstd --patch-from` ou `bsdiff4`), não o
+   arquivo inteiro.
 5. Rode `python tools/validate_catalog.py`.
 6. Abra um Pull Request.
 
@@ -19,10 +22,17 @@
 - A tradução deve ser sua ou ter autorização/créditos do autor original.
 - **Nenhum arquivo do jogo** pode ser incluído (assets, executáveis,
   arquivos de dados originais, cracks).
+- Quando o arquivo traduzido substituir um arquivo do jogo, publique apenas o
+  **delta/patch** contra o original limpo (`zstd --patch-from`, `bsdiff4`,
+  etc.). Não suba o arquivo inteiro.
+- Não inclua assets não traduzidos (texturas, áudio, vídeos, executáveis) só
+  para fazer o mod funcionar.
 - O instalador deve ser verificável: HTTPS + SHA-256 + fonte.
 - Deve haver um jeito de **desinstalar/restaurar** o original.
 - Créditos claros no manifesto e no instalador.
 - Licença compatível com a distribuição do instalador/código.
+- Pedidos de remoção de autores/publishers são atendidos; veja
+  [`TAKEDOWN.md`](TAKEDOWN.md).
 
 ## Validação
 

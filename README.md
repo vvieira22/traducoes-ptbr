@@ -78,6 +78,27 @@ Veja [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) e
 
 Veja [`SECURITY.md`](SECURITY.md).
 
+## Remoção a pedido (opt-out)
+
+Este é um projeto de fãs, gratuito e sem fins comerciais. Se você é autor da
+tradução original ou detentor de direitos e quer que qualquer conteúdo seja
+removido, abra uma issue com o título `[Takedown] <jogo/repositório>` ou
+contate o mantenedor pelo GitHub. O conteúdo é removido em até **72 horas**,
+sem burocracia. Veja [`TAKEDOWN.md`](TAKEDOWN.md).
+
+## Gratuito e sem monetização
+
+Não há doações, Patreon, Pix, anúncios, paywall, encurtadores pagos ou
+qualquer forma de monetização vinculada ao projeto. Todos os downloads são
+gratuitos, publicados com SHA-256 e código-fonte para auditoria.
+
+## Aviso
+
+Projeto **não oficial**, sem afiliação com Valve/Steam, Rockstar/Take-Two,
+Remedy, Quantic Dream, Aspyr ou demais publishers. Jogos, marcas e artes
+pertencem aos seus respectivos donos. As traduções são obras derivadas não
+comerciais da comunidade; os créditos originais ficam em cada manifesto.
+
 ## Créditos e licença
 
 - Código do catálogo/launcher: MIT (`LICENSE`).

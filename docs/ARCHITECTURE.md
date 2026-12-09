@@ -93,6 +93,19 @@ catálogo, após conferir o hash e com confirmação do usuário.
 - Futuro: catálogo assinado, atualizações delta (como no Prototype) e
   instalação silenciosa com progresso.
 
+## Isolamento de releases (blast radius)
+
+Para reduzir o risco de um único takedown derrubar o hub inteiro:
+
+- O repositório principal mantém catálogo, site, launcher e documentação.
+- Jogos de maior risco (ex.: GTA IV) devem ter um **repositório satélite**
+  apenas para instalador/release, com o catálogo apontando para a URL do
+  release.
+- Um DMCA/takedown em um satélite remove apenas aquele jogo; o catálogo
+  continua no ar e a entrada pode ser marcada como `deprecated`.
+- Releases com apenas patches/deltas são preferíveis; evite arquivos
+  derivados grandes no repositório principal.
+
 ## Segurança
 
 - HTTPS obrigatório.
@@ -101,4 +114,9 @@ catálogo, após conferir o hash e com confirmação do usuário.
 - Assinatura de código recomendada (SignPath Foundation para open source,
   OV/EV para projetos comerciais).
 - Nenhum arquivo de jogo, crack ou conteúdo pirata.
+- Sempre que possível, apenas patches/deltas contra o jogo original
+  (`zstd --patch-from`, `bsdiff4`).
+- Pedidos de remoção de autores/publishers são atendidos em até 72 horas
+  (`TAKEDOWN.md`).
+- Projeto gratuito, sem monetização, anúncios ou encurtadores pagos.
 

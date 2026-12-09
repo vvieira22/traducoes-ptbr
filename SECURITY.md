@@ -26,6 +26,21 @@ verificação primária. Não confie em arquivos de sites aleatórios.
 - Não baixa de URLs fora do catálogo.
 - Não coleta dados pessoais.
 
+## Remoção de conteúdo (takedown)
+
+O projeto remove, de boa-fé, qualquer conteúdo reclamado por autor da
+tradução original ou detentor de direitos. O pedido pode ser feito por issue
+com o título `[Takedown] <jogo/repositório>` ou pelo perfil do mantenedor no
+GitHub. O prazo de remoção é de até **72 horas** após a confirmação.
+
+Detalhes em [`TAKEDOWN.md`](TAKEDOWN.md).
+
+## Sem monetização
+
+O projeto é 100% gratuito. Não há doações, Patreon, Pix, anúncios, paywall,
+encurtadores pagos ou qualquer receita vinculada aos downloads. Os ganhos de
+terceiros com a tradução original não são apropriados pelo projeto.
+
 ## Reportar vulnerabilidades
 
 Abra uma issue privada/security advisory no GitHub ou entre em contato com o
