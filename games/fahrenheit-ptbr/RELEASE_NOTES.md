@@ -15,7 +15,7 @@ AppID 312840), build **1134738**.
 
 ## Assets
 
-- `Instalar_Traducao_Fahrenheit_PTBR_Setup.exe` — instalador (~4,6 MB)
+- `Instalar_Traducao_Fahrenheit_PTBR_Setup.exe` — instalador (~4,9 MB)
 - `Traducao_Fahrenheit_PTBR_v1.1_Source.zip` — código-fonte, patches e
   imagens (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
@@ -25,8 +25,8 @@ AppID 312840), build **1134738**.
 ## Hashes
 
 ```
-499A380302E18646790E6916E8256B63F1F3BA542638355D050DC1A9FB862704  Instalar_Traducao_Fahrenheit_PTBR_Setup.exe
-AF75D09930C69B49EE2FFF2E75F23B20CB186E4A0AD800A724FA3930194D0A14  Traducao_Fahrenheit_PTBR_v1.1_Source.zip
+22BE755847C21BB5B251E0BF5BBB0455897A17588C4F92986EEB7A4E43E792E3  Instalar_Traducao_Fahrenheit_PTBR_Setup.exe
+3D45912CAD994FCEB7CE233D89327853A3D9D9ECA61659C12603E13B3BC6D498  Traducao_Fahrenheit_PTBR_v1.1_Source.zip
 ```
 
 ## Requisitos

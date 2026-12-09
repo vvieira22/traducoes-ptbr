@@ -10,14 +10,14 @@
   "texts_translated": 57383,
   "installer": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.1/Instalar_Traducao_GTA_IV_PTBR_Setup.exe",
-    "sha256": "86D654EF81BEF7AFB8082BACF20DFB5001C1011239BE8CD531C9B484048E79B9",
-    "size": 5331929,
+    "sha256": "1D163298930FEB525F31EFE754C9F0DF059A1BA973CCEB032DEF7D71D781D704",
+    "size": 5073914,
     "type": "inno-setup"
   },
   "source": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/gta-iv-v1.1/Traducao_GTA_IV_PTBR_v1.1_Source.zip",
-    "sha256": "7506312C4BE0D3ECDCA73CB30CBD7E57931AB227D36FC2F7E84C217A957A3EF7",
-    "size": 2983131
+    "sha256": "5995391F250FFFAD49C5F8646F726877B2DA59B1A5ABE3DCF0CF4BA40F39B93B",
+    "size": 2899406
   },
   "uninstall": {
     "method": "inno-setup",

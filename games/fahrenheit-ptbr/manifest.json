@@ -12,14 +12,14 @@
   "override_size": 41950,
   "installer": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.1/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe",
-    "sha256": "499A380302E18646790E6916E8256B63F1F3BA542638355D050DC1A9FB862704",
-    "size": 4788107,
+    "sha256": "22BE755847C21BB5B251E0BF5BBB0455897A17588C4F92986EEB7A4E43E792E3",
+    "size": 5159637,
     "type": "inno-setup"
   },
   "source": {
     "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.1/Traducao_Fahrenheit_PTBR_v1.1_Source.zip",
-    "sha256": "AF75D09930C69B49EE2FFF2E75F23B20CB186E4A0AD800A724FA3930194D0A14",
-    "size": 2585927
+    "sha256": "3D45912CAD994FCEB7CE233D89327853A3D9D9ECA61659C12603E13B3BC6D498",
+    "size": 2743543
   },
   "uninstall": {
     "method": "inno-setup",

@@ -21,7 +21,7 @@ e *The Ballad of Gay Tony*.
 
 ## Assets
 
-- `Instalar_Traducao_GTA_IV_PTBR_Setup.exe` — instalador (5,3 MB)
+- `Instalar_Traducao_GTA_IV_PTBR_Setup.exe` — instalador (5,1 MB)
 - `Traducao_GTA_IV_PTBR_v1.1_Source.zip` — código-fonte, patches e imagens
   (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
@@ -31,8 +31,8 @@ e *The Ballad of Gay Tony*.
 ## Hashes
 
 ```
-86D654EF81BEF7AFB8082BACF20DFB5001C1011239BE8CD531C9B484048E79B9  Instalar_Traducao_GTA_IV_PTBR_Setup.exe
-7506312C4BE0D3ECDCA73CB30CBD7E57931AB227D36FC2F7E84C217A957A3EF7  Traducao_GTA_IV_PTBR_v1.1_Source.zip
+1D163298930FEB525F31EFE754C9F0DF059A1BA973CCEB032DEF7D71D781D704  Instalar_Traducao_GTA_IV_PTBR_Setup.exe
+5995391F250FFFAD49C5F8646F726877B2DA59B1A5ABE3DCF0CF4BA40F39B93B  Traducao_GTA_IV_PTBR_v1.1_Source.zip
 ```
 
 ## Requisitos
