@@ -12,9 +12,9 @@ reaplicada sobre os arquivos do build atual da Steam.
 
 [h2]O que é traduzido[/h2]
 [list]
-[*]Menus, interface e opções
+[*]Menus de pausa, opções, controles, combos e seleção de save
 [*]Legendas e diálogos (8.092 textos)
-[*]Textos de carregamento e dicas
+[*]Dicas de tela e textos de ajuda localizados
 [/list]
 
 [h2]Como instalar[/h2]
@@ -34,6 +34,17 @@ Painel de Controle > Programas e Recursos > "Tradução PT-BR - Prince of
 Persia (2008)". O desinstalador restaura os arquivos originais.
 
 [h2]Observações[/h2]
+[list]
+[*]O launcher da Ubisoft (Launch the game / Settings / Quit) é um programa
+separado e permanece em inglês.
+[*]O menu principal (MAIN MENU/NEW GAME/LOAD GAME) e os títulos de
+carregamento são desenhados pelo executável/UI proprietária. Traduzi-los
+exigiria alterar o executável (DRM da Steam) e assets do jogo; não fazemos
+isso por direitos autorais e para não quebrar a Steam. Permanecem em inglês.
+[*]Pausa, opções, controles, saves e legendas ficam em português.
+[*]Em PCs mais novos, ative o V-Sync no launcher (Settings) para evitar
+travamento no New Game; em alguns PCs não é necessário.
+[/list]
 [list]
 [*]"Verificar integridade dos arquivos" na Steam desfaz a tradução.
 [*]Nenhum arquivo completo do jogo é distribuído: apenas diferenças.

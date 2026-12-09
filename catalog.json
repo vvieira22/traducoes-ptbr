@@ -144,9 +144,9 @@
       "steam_appid": 19980,
       "build": "604",
       "language": "pt-BR",
-      "version": "1.2",
+      "version": "1.1",
       "status": "available",
-      "summary": "Menus, interface, legendas e diálogos (8.092 textos), com áudio original em inglês.",
+      "summary": "Menus de pausa/opções/controles/saves e legendas (8.092 textos); launcher e menu principal permanecem em inglês.",
       "credits": "Central de Traduções / GameVicio • port para Steam: comunidade",
       "tags": [
         "ação",
@@ -154,15 +154,15 @@
         "steam"
       ],
       "installer": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
-        "sha256": "36C40F4F507A36A475A2ACD4C1DABA6FD3C0CB169C7DD296F656CE376EB4C43E",
-        "size": 4944745,
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
+        "sha256": "ED5EDD69C45DB748017F4272E2ACCAC3F34C063C1EF690A5C5A8D0DC08C7111C",
+        "size": 4941500,
         "type": "inno-setup"
       },
       "source": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip",
-        "sha256": "CD0B072B756114D34F13E2D6014D9C0B21793C59167F9C86AF55AC02691DD6FC",
-        "size": 2565604
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip",
+        "sha256": "A0C25813D4F3AAB6BE7F6A4F0D365660092598440E96DA770C37B23FDEBE8EEA",
+        "size": 2562136
       },
       "manifest": "games/prince-of-persia-2008-ptbr/manifest.json",
       "screenshots": [

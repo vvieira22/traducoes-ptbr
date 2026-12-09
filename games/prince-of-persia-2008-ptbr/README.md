@@ -1,16 +1,17 @@
 # Prince of Persia (2008) — Tradução PT-BR
 
 > **Resumo:** a tradução brasileira originalmente feita para a versão GOG foi
-> reconstruída e **portada para o build atual da Steam** (AppID 19980) — menus,
-> interface e 8.092 legendas/diálogos em português, aplicados como **patches
-> diferenciais de ~1,9 MB**, sem distribuir arquivos do jogo.
+> reconstruída e **portada para o build atual da Steam** (AppID 19980) — menus
+> de pausa/opções/controles/saves e 8.092 legendas/diálogos em português,
+> aplicados como **patches diferenciais de ~1,9 MB**, sem distribuir arquivos
+> do jogo.
 
 ## Downloads
 
 | Arquivo | Tamanho | SHA-256 |
 |---------|---------|---------|
-| [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `36C40F4F507A36A475A2ACD4C1DABA6FD3C0CB169C7DD296F656CE376EB4C43E` |
-| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip) | 2,57 MB | `CD0B072B756114D34F13E2D6014D9C0B21793C59167F9C86AF55AC02691DD6FC` |
+| [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `ED5EDD69C45DB748017F4272E2ACCAC3F34C063C1EF690A5C5A8D0DC08C7111C` |
+| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip) | 2,56 MB | `A0C25813D4F3AAB6BE7F6A4F0D365660092598440E96DA770C37B23FDEBE8EEA` |
 
 Confira também o `SHA256SUMS.txt` do release.
 
@@ -29,10 +30,32 @@ atual), ~3 GB livres em disco e ~1,5 GB de memória durante a instalação.
 
 | Arquivo | Conteúdo traduzido |
 |---------|--------------------|
-| `DataPC.forge` | Menus, interface, opções, telas de save/carregamento |
+| `DataPC.forge` | Menus de pausa, opções, controles, combos e saves |
 | `DataPC_lod.forge` | Legendas e diálogos (8.092 textos) |
 
 Nenhum arquivo completo do jogo é distribuído. O áudio permanece em inglês.
+
+## Limitações (importante)
+
+- **Launcher da Ubisoft** (`Launch the game` / `Settings` / `Quit`): é um
+  programa separado do jogo e **permanece em inglês**.
+- **Menu principal** (`MAIN MENU` / `NEW GAME` / `LOAD GAME` / `OPTIONS` /
+  `EXTRAS` / `QUIT`) e **títulos de carregamento**: são desenhados pelo
+  executável/UI proprietária do jogo. Traduzi-los exigiria alterar o
+  executável (DRM da Steam) e assets do jogo, o que **não é feito por
+  direitos autorais e para não quebrar a Steam**. Essas partes permanecem em
+  inglês.
+- Os menus de pausa, opções, controles, combos, saves e as legendas **estão
+  em português**.
+
+## Travamento no New Game (V-Sync)
+
+Em **PCs mais novos**, ative o **V-Sync** no launcher (Settings) para evitar
+travamento/crash na tela de carregamento ao iniciar um New Game. Em alguns
+PCs isso não é necessário; o instalador **não altera** essa opção.
+
+Se ainda travar, limite o processo `PrinceOfPersia_Launcher.exe` a 1 núcleo de
+CPU no Gerenciador de Tarefas ou use modo de compatibilidade Windows 7.
 
 ## Desinstalação
 
@@ -44,13 +67,6 @@ o traduzido**. Se a Steam atualizou o jogo, os arquivos dela são preservados.
 
 ## Observações
 
-- **Menu principal** (`MAIN MENU` / `NEW GAME` / `LOAD GAME`), títulos de
-  carregamento e alguns avisos (ex.: confirmação de sair) são desenhados pelo
-  próprio jogo fora do pacote de localização e permanecem em inglês. Pausa,
-  opções, controles, saves, dicas e legendas ficam em português.
-- Se o jogo travar no carregamento ao iniciar um New Game, ative o V-Sync no
-  launcher (Settings); em alguns PCs não é necessário. Se ainda travar, limite
-  o processo a 1 núcleo de CPU no Gerenciador de Tarefas.
 - **Verificar integridade dos arquivos** na Steam desfaz a tradução; rode o
   Setup novamente para reaplicar.
 - Se a Steam atualizar o jogo, o instalador avisa que o build não é mais

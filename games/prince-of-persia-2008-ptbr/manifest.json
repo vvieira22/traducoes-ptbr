@@ -5,7 +5,7 @@
   "game_build": "604",
   "game_build_note": "build atual da Steam (AppID 19980)",
   "language": "pt-BR",
-  "version": "1.2",
+  "version": "1.1",
   "status": "available",
   "files_translated": 8175,
   "texts": {
@@ -13,15 +13,15 @@
     "menu_and_ui": 83
   },
   "installer": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
-    "sha256": "36C40F4F507A36A475A2ACD4C1DABA6FD3C0CB169C7DD296F656CE376EB4C43E",
-    "size": 4944745,
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe",
+    "sha256": "ED5EDD69C45DB748017F4272E2ACCAC3F34C063C1EF690A5C5A8D0DC08C7111C",
+    "size": 4941500,
     "type": "inno-setup"
   },
   "source": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip",
-    "sha256": "CD0B072B756114D34F13E2D6014D9C0B21793C59167F9C86AF55AC02691DD6FC",
-    "size": 2565604
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.1/Traducao_Prince_of_Persia_2008_PTBR_v1.1_Source.zip",
+    "sha256": "A0C25813D4F3AAB6BE7F6A4F0D365660092598440E96DA770C37B23FDEBE8EEA",
+    "size": 2562136
   },
   "uninstall": {
     "method": "inno-setup",
@@ -43,8 +43,10 @@
   "notes": [
     "O instalador não distribui arquivos completos do jogo; aplica apenas patches diferenciais (zstd) sobre os arquivos originais.",
     "O SHA-256 dos arquivos originais é validado antes de qualquer alteração; um jogo atualizado pela Steam é recusado com aviso.",
-    "Menus de pausa, opções, controles, saves, dicas e legendas ficam em português; o menu principal (MAIN MENU / NEW GAME / LOAD GAME), títulos de carregamento e alguns avisos (ex.: confirmação de sair) são desenhados pelo jogo fora do pacote de localização e permanecem em inglês.",
-    "Se o jogo travar na tela de carregamento ao iniciar um New Game, ative o V-Sync no launcher (Settings) ou no registro do jogo. Em alguns PCs isso não é necessário; o instalador não altera essa opção.",
+    "O launcher da Ubisoft (tela Launch the game / Settings / Quit) é um programa separado do jogo e permanece em inglês.",
+    "O menu principal do jogo (MAIN MENU / NEW GAME / LOAD GAME / OPTIONS / EXTRAS / QUIT) e os títulos de carregamento são desenhados pelo executável/UI proprietária. Traduzi-los exigiria alterar o executável (DRM da Steam) e assets do jogo, o que não é feito por direitos autorais e para não quebrar a Steam.",
+    "Menus de pausa, opções, controles, combos, seleção de save e as 8.092 legendas/diálogos ficam em português.",
+    "Em PCs mais novos, ative o V-Sync no launcher (Settings) para evitar travamento no carregamento ao iniciar um New Game. Em alguns PCs isso não é necessário; o instalador não altera essa opção.",
     "Backup automático dos originais em <instalação>\\backup; a desinstalação restaura apenas se o arquivo atual ainda for o traduzido.",
     "Verificar integridade na Steam desfaz a tradução; execute o Setup novamente para reaplicar.",
     "Áudio permanece em inglês (a tradução cobre textos, menus e legendas).",
@@ -52,25 +54,17 @@
   ],
   "changelog": [
     {
-      "version": "1.2",
-      "date": "2026-12-09",
-      "changes": [
-        "Menu/pausa/opções traduzidos também no primeiro pacote inglês do Game Bootstrap (o jogo usa esse pacote; a 1.1 traduzia apenas o segundo).",
-        "Textos aplicados sem alterar a cauda/estrutura dos pacotes, evitando o crash de inicialização.",
-        "Instalador ativa o V-Sync, correção conhecida do travamento no New Game.",
-        "Instalador atualiza automaticamente quem tem a versão 1.1 (delta 1.1 → 1.2).",
-        "Pacote de legendas mantido na estrutura exata do build da Steam (8.092 textos)."
-      ]
-    },
-    {
       "version": "1.1",
       "date": "2026-12-09",
       "changes": [
         "Port da tradução (feita originalmente para a versão GOG) para o build atual da Steam.",
-        "8.092 diálogos e 83 textos de menu/interface reconstruídos a partir do pacote original.",
-        "Pacotes de localização remontados na estrutura exata do build da Steam.",
-        "Patches diferenciais zstd, sem distribuir arquivos do jogo.",
-        "Instalador com detecção da Steam, validação SHA-256, backup e restauração."
+        "8.092 diálogos/legendas e 83 textos de menu/interface (pausa, opções, controles, combos e saves) reconstruídos a partir do pacote original.",
+        "Menu/pausa/opções aplicado nos dois pacotes ingleses do Game Bootstrap (o jogo usa o primeiro; a versão inicial só traduzia o segundo).",
+        "Pacote de legendas mesclado na estrutura exata do pacote inglês da Steam, evitando o travamento no carregamento.",
+        "Patches diferenciais zstd: ~1,9 MB no total, sem distribuir arquivos do jogo.",
+        "Instalador com detecção da Steam, validação SHA-256, backup, rollback e restauração.",
+        "Limitações documentadas: launcher da Ubisoft e menu principal/títulos de carregamento permanecem em inglês (executável/DRM e direitos autorais).",
+        "Aviso de V-Sync para PCs mais novos, sem forçar a alteração."
       ]
     }
   ]
