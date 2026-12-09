@@ -1,0 +1,73 @@
+[h1]Tradução PT-BR — Alan Wake (Steam)[/h1]
+
+[b]Tradução completa em português do Brasil para o Alan Wake da Steam
+(AppID 108710).[/b] Inclui menus, HUD, objetivos, legendas de diálogo,
+manuscritos e mensagens de interface. O instalador faz backup dos arquivos
+originais e restaura tudo na desinstalação.
+
+[h2]Download — como acessar[/h2]
+A Steam bloqueia links externos neste guia. Para baixar, faça uma destas opções:
+[list]
+[*]Pesquise no Google por [b]Tradução PT-BR Alan Wake[/b] e abra a página oficial do projeto; ou
+[*]Use o link fixado no meu perfil.
+[/list]
+
+O instalador tem cerca de 2 MB e [b]não contém arquivos originais do jogo[/b].
+Ele copia apenas os arquivos de localização em português para a pasta do jogo.
+
+[h2]Requisitos[/h2]
+[list]
+[*]Alan Wake na Steam (AppID 108710), versão atual.
+[*]Windows 10/11 64 bits.
+[*]Executar o instalador como Administrador.
+[/list]
+
+[h2]Como instalar[/h2]
+[list=1]
+[*]Feche o Alan Wake.
+[*]Baixe o instalador pela página do projeto.
+[*]Execute o Setup como Administrador.
+[*]Confirme a pasta do jogo (ele detecta automaticamente).
+[*]Clique em Instalar.
+[*]Abra o jogo pela Steam. A tradução é reconhecida automaticamente.
+[/list]
+
+[h2]Como desinstalar / restaurar[/h2]
+[b]Painel de Controle → Programas e Recursos → “Tradução PT-BR - Alan Wake”
+→ Desinstalar.[/b] O desinstalador restaura os arquivos originais.
+
+Também há o atalho [b]Desinstalar a tradução[/b] no Menu Iniciar, ou use
+“Verificar integridade dos arquivos” na Steam.
+
+[h2]O que foi traduzido[/h2]
+[list]
+[*]5.549 textos: menus, HUD, objetivos, legendas, manuscritos e interface.
+[*]Texturas de palavras de partículas localizadas.
+[*]Nomes próprios e marcas mantidos como no original.
+[/list]
+
+[h2]Segurança e transparência[/h2]
+[list]
+[*]Instalador e código-fonte publicados junto do download.
+[*]SHA-256 disponível na página do projeto.
+[*]Instalador não assinado; baixe apenas pela página oficial.
+[*]Nenhum arquivo original do jogo é distribuído.
+[/list]
+
+[h2]Observações[/h2]
+[list]
+[*]Se a Steam atualizar o jogo e a tradução sumir, rode o Setup novamente.
+[*]“Verificar integridade” na Steam baixa os arquivos originais.
+[*]A tradução original foi feita para as versões 1.00 a 1.06 e continua
+compatível com a versão atual da Steam.
+[/list]
+
+[h2]Créditos[/h2]
+[list]
+[*]Tradução original: [b]Tribo Gamer Brasil[/b] (v1.06, 2018).
+[*]Instalador, backup e restauração: [b]Vitor Vieira (vvieira22)[/b].
+[*]Alan Wake © Remedy Entertainment. Todos os direitos reservados.
+[/list]
+
+[b]Palavras-chave:[/b] tradução, português, português do Brasil, PT-BR,
+Brasil, localização, Alan Wake, Steam, instalador, desinstalador.

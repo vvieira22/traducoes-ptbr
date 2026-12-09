@@ -1,0 +1,57 @@
+{
+  "id": "alan-wake-ptbr",
+  "name": "Alan Wake",
+  "steam_appid": 108710,
+  "game_build": "14596864",
+  "game_build_date": "2024-09-10",
+  "language": "pt-BR",
+  "version": "1.0",
+  "status": "available",
+  "texts_translated": 5549,
+  "installer": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
+    "sha256": "EE1763DFF48BFF652960F022EDB952EF7619699B3710478CE7E682E204AE8759",
+    "size": 2806356,
+    "type": "inno-setup"
+  },
+  "source": {
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Traducao_Alan_Wake_PTBR_v1.0_Source.zip",
+    "sha256": "ABCF5BFC2E519FB7FDDF7FAEB018EE1CC3DE14A4DD3817B1B37D55529E73AEC7",
+    "size": 401646
+  },
+  "uninstall": {
+    "method": "inno-setup",
+    "restores_originals": true,
+    "panel": "Painel de Controle > Programas e Recursos > Tradução PT-BR - Alan Wake"
+  },
+  "requirements": [
+    "Windows 10/11 64 bits",
+    "Alan Wake na Steam (AppID 108710), versão atual",
+    "Executar o instalador como Administrador"
+  ],
+  "credits": {
+    "original_translation": "Tribo Gamer Brasil (v1.06, 2018)",
+    "adaptation": "comunidade",
+    "game": "Alan Wake © Remedy Entertainment"
+  },
+  "notes": [
+    "O instalador não contém arquivos originais do jogo; copia apenas os arquivos de localização em português.",
+    "Os arquivos originais são copiados para um backup e restaurados na desinstalação.",
+    "5.549 textos traduzidos: menus, HUD, objetivos, legendas, manuscritos e interface.",
+    "A tradução foi feita para as versões 1.00 a 1.06 e continua compatível com a versão atual da Steam.",
+    "Verificar integridade na Steam desfaz a tradução; rode o Setup novamente.",
+    "Instalador não assinado; o código-fonte está disponível para auditoria."
+  ],
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2026-12-09",
+      "changes": [
+        "Porte da tradução original da Tribo Gamer (v1.06) para instalador Inno Setup.",
+        "Detecção automática da pasta do jogo pela Steam (AppID 108710).",
+        "Backup dos arquivos originais e restauração na desinstalação.",
+        "Página no catálogo, guia da Steam e código-fonte publicados."
+      ]
+    }
+  ]
+}
