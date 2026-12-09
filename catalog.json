@@ -54,14 +54,14 @@
       ],
       "installer": {
         "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
-        "sha256": "EE1763DFF48BFF652960F022EDB952EF7619699B3710478CE7E682E204AE8759",
+        "sha256": "88BD3B695935D99B6A69A1DDACDA3D4DB6AEE19D1774D486A7BCCC268666AA6C",
         "size": 2806356,
         "type": "inno-setup"
       },
       "source": {
         "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Traducao_Alan_Wake_PTBR_v1.0_Source.zip",
-        "sha256": "ABCF5BFC2E519FB7FDDF7FAEB018EE1CC3DE14A4DD3817B1B37D55529E73AEC7",
-        "size": 401646
+        "sha256": "FD603B654B60DABD24BAD8FAA9269639C557C246D98BABC4D18AA185DCD518C4",
+        "size": 401634
       },
       "manifest": "games/alan-wake-ptbr/manifest.json",
       "screenshots": [
