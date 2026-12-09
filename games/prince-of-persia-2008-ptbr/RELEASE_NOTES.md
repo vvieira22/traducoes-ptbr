@@ -16,15 +16,16 @@
   rollback em caso de erro.
 - **Atualização da 1.1**: o instalador reconhece os arquivos da versão 1.1 e
   aplica um delta 1.1 → 1.2.
-- **Correção do travamento**: o instalador ativa o V-Sync, correção conhecida
-  para o congelamento no carregamento ao iniciar um New Game.
+- **Travamento no New Game**: se acontecer, ative o V-Sync no launcher
+  (Settings); em alguns PCs não é necessário. O instalador não altera essa
+  opção.
 
 ## Assets
 
 | Asset | SHA-256 | Tamanho |
 |-------|---------|---------|
-| `Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe` | `A05D6F664EF2C0ACD15AF157C94A819E9592B33A888752627BCFCCCB44A21F3F` | 4.944.811 |
-| `Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip` | `EAA70ACC0BFCA6B611B9E7775BAE3574E9EDC54E327FCEDA07A87EF214F1025D` | 2.565.653 |
+| `Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe` | `36C40F4F507A36A475A2ACD4C1DABA6FD3C0CB169C7DD296F656CE376EB4C43E` | 4.944.745 |
+| `Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip` | `CD0B072B756114D34F13E2D6014D9C0B21793C59167F9C86AF55AC02691DD6FC` | 2.565.604 |
 | `SHA256SUMS.txt` | — | — |
 | `LEIA-ME.txt` | — | — |
 

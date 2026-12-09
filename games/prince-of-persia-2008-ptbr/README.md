@@ -9,8 +9,8 @@
 
 | Arquivo | Tamanho | SHA-256 |
 |---------|---------|---------|
-| [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `A05D6F664EF2C0ACD15AF157C94A819E9592B33A888752627BCFCCCB44A21F3F` |
-| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip) | 2,57 MB | `EAA70ACC0BFCA6B611B9E7775BAE3574E9EDC54E327FCEDA07A87EF214F1025D` |
+| [Instalador (Setup)](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Instalar_Traducao_Prince_of_Persia_2008_PTBR_Setup.exe) | 4,94 MB | `36C40F4F507A36A475A2ACD4C1DABA6FD3C0CB169C7DD296F656CE376EB4C43E` |
+| [Código-fonte e patches](https://github.com/vvieira22/traducoes-ptbr/releases/download/prince-of-persia-2008-v1.2/Traducao_Prince_of_Persia_2008_PTBR_v1.2_Source.zip) | 2,57 MB | `CD0B072B756114D34F13E2D6014D9C0B21793C59167F9C86AF55AC02691DD6FC` |
 
 Confira também o `SHA256SUMS.txt` do release.
 
@@ -48,8 +48,8 @@ o traduzido**. Se a Steam atualizou o jogo, os arquivos dela são preservados.
   carregamento e alguns avisos (ex.: confirmação de sair) são desenhados pelo
   próprio jogo fora do pacote de localização e permanecem em inglês. Pausa,
   opções, controles, saves, dicas e legendas ficam em português.
-- O instalador **ativa o V-Sync**; essa é a correção conhecida para o
-  travamento no carregamento ao iniciar um New Game. Se ainda travar, limite
+- Se o jogo travar no carregamento ao iniciar um New Game, ative o V-Sync no
+  launcher (Settings); em alguns PCs não é necessário. Se ainda travar, limite
   o processo a 1 núcleo de CPU no Gerenciador de Tarefas.
 - **Verificar integridade dos arquivos** na Steam desfaz a tradução; rode o
   Setup novamente para reaplicar.
