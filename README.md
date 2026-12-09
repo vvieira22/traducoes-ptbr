@@ -15,7 +15,7 @@ jogos.
 | Jogo | Steam AppID | Build | Versão | Status |
 |------|-------------|-------|--------|--------|
 | [Prototype](games/prototype-ptbr/README.md) | 10150 | 19788432 | 1.1 | Disponível |
-| [Alan Wake](games/alan-wake-ptbr/README.md) | 108710 | 14596864 | 1.0 | Disponível |
+| [Alan Wake](games/alan-wake-ptbr/README.md) | 108710 | 14596864 | 1.1 | Disponível |
 | [Grand Theft Auto IV: The Complete Edition](games/gta-iv-ptbr/README.md) | 12210 | 14009960 | 1.1 | Disponível |
 | [Fahrenheit: Indigo Prophecy Remastered](games/fahrenheit-ptbr/README.md) | 312840 | 1134738 | 1.1 | Disponível |
 

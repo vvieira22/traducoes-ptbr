@@ -5,19 +5,19 @@
   "game_build": "14596864",
   "game_build_date": "2024-09-10",
   "language": "pt-BR",
-  "version": "1.0",
+  "version": "1.1",
   "status": "available",
   "texts_translated": 5549,
   "installer": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
-    "sha256": "687DB81771C8E46D0EA569F6965D500ABCC57F175B705399008BA0456EB94FBE",
-    "size": 2900334,
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.1/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
+    "sha256": "C4CC2BF7A15E832581FAD8F0125889B885113F7218D9A209BF101A5AD60CA357",
+    "size": 2887062,
     "type": "inno-setup"
   },
   "source": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Traducao_Alan_Wake_PTBR_v1.0_Source.zip",
-    "sha256": "F48BB41E42D3300272D3CFF24244417AF83508C5309510B66188EDA09C0652A9",
-    "size": 432421
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.1/Traducao_Alan_Wake_PTBR_v1.1_Source.zip",
+    "sha256": "E76CCD1CE11BEC6FD3047A66CEF78408F343BFD28F551F093A42FC4C53F10C42",
+    "size": 437639
   },
   "uninstall": {
     "method": "inno-setup",
@@ -43,6 +43,13 @@
     "Instalador não assinado; o código-fonte está disponível para auditoria."
   ],
   "changelog": [
+    {
+      "version": "1.1",
+      "date": "2026-12-09",
+      "changes": [
+        "Ícone do instalador atualizado para o ícone oficial limpo da Steam (sem texto sobreposto ou faixas)."
+      ]
+    },
     {
       "version": "1.0",
       "date": "2026-12-09",
