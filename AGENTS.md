@@ -156,20 +156,53 @@ Padrões:
 - Créditos sempre: tradução original, port/adaptação, jogo e publisher.
 - `TAKEDOWN.md`: remoção em até 72h a pedido de autor/detentor.
 
-## 6. Release
+## 6. Versionamento (`X.Y` — sempre 2 números)
 
-- Tag: `<slug>-v<versão>` (ex.: `fahrenheit-v1.1`).
+Para manter a leitura simples e honesta para o usuário final, use **apenas
+dois números (`X.Y`)** — ex.: `1.0`, `1.1`, `1.2`, `2.0`. **Nunca** use três
+dígitos (`1.0.1`, `1.0.2`).
+
+- **`1.0` — Reempacotamento fiel (sem mudança na tradução nem ganho estrutural):**
+  quando a tradução original já funciona no build atual e o trabalho do hub
+  foi apenas empacotar em um instalador Inno Setup auditável, com detecção da
+  Steam, backup/restauração e créditos (ex.: **Alan Wake `1.0`**, *language
+  pack* original mantido intacto).
+- **`1.1`, `1.2`... — Evolução técnica ou de conteúdo real:**
+  use já na estreia (`1.1`) quando o projeto entrega um **ganho concreto além
+  do instalador** sobre o pacote histórico, ou ao lançar uma atualização
+  funcional depois da `1.0` consolidada:
+  1. **Port / adaptação de build ou textos novos** (ex.: **Prototype `1.1`** —
+     adaptação para o update 2025 da Steam + TextBible 100%).
+  2. **Conversão para patches diferenciais / redução drástica ou remoção de
+     assets do jogo** (ex.: **Fahrenheit `1.1`** — 2,66 GB → 4,9 MB; **GTA IV
+     `1.1`** — `.gxt`/`.wtd` + backups brutos → ~2 MB de patches unificando a
+     *Complete Edition*).
+  3. **Correção funcional pós-lançamento** que muda o que é aplicado no jogo
+     ou adiciona suporte a um novo patch da Steam.
+- **`2.0` — Retradução ou revisão completa:** nova tradução feita do zero ou
+  revisão integral do texto.
+- **Ajustes cosméticos ou de empacotamento sem impacto nos arquivos do jogo**
+  (troca de ícone, capa, wizard, texto de README ou encoding do assistente):
+  **não sobem versão**. Recompile na mesma versão (`1.0` continua `1.0`, `1.1`
+  continua `1.1`), substitua os assets do release daquela tag e atualize o
+  SHA-256/tamanho no `catalog.json` e `manifest.json`.
+
+## 7. Release
+
+- Tag: `<slug>-v<versão>` (ex.: `alan-wake-v1.0`, `fahrenheit-v1.1`).
 - Assets: setup, source zip, `SHA256SUMS.txt`, `LEIA-ME.txt`.
 - Nunca subir `.gxt`, `.wtd`, `.rmdp`, `.bin`, áudio, texturas ou executáveis
   originais do jogo.
-- Se uma versão antiga ainda hospeda arquivos completos do jogo, **apague o
-  release/tag antigo** depois de publicar a versão corrigida.
+- Se uma versão antiga ainda hospeda arquivos completos do jogo ou uma tag foi
+  substituída, **apague o release/tag antigo** depois de publicar a versão
+  correta.
 - Verifique os hashes baixando os assets publicados.
 - Projeto gratuito: sem Pix, Patreon, anúncios, paywall ou encurtadores.
 
-## 7. Checklist de QA
+## 8. Checklist de QA
 
 - [ ] `python tools/validate_catalog.py` passa.
+- [ ] Versão segue a regra `X.Y` (`1.0` = reempacotamento fiel; `1.1+` = evolução técnica/conteúdo real; sem `1.0.1`).
 - [ ] Instalação em pasta fake: arquivos traduzidos batem com o manifesto.
 - [ ] Backup contém os originais corretos.
 - [ ] Desinstalação restaura os originais (ou não mexe se a Steam já mudou).
@@ -182,8 +215,9 @@ Padrões:
 - [ ] GitHub Pages buildou (`gh api repos/<owner>/<repo>/pages/builds/latest`).
 - [ ] Downloads do release batem com os hashes do catálogo/manifesto.
 
-## 8. Proibido
+## 9. Proibido
 
+- Versões com 3 dígitos (`1.0.1`, `1.0.2`) ou subir `1.1` só por troca cosmética de arte/ícone.
 - Texto “TRADUÇÃO PT-BR”/“PT-BR” sobreposto em capa, ícone ou wizard.
 - Ícone customizado com texto.
 - Arquivos completos do jogo no repositório ou no release quando um delta é

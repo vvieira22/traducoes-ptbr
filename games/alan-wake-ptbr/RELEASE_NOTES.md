@@ -1,23 +1,22 @@
-# Alan Wake PT-BR — v1.1
+# Alan Wake PT-BR — v1.0
 
 Tradução PT-BR para o **Alan Wake** da Steam (AppID 108710), compatível com
 a versão atual do jogo.
 
 ## Destaques
 
-- **Ícone oficial limpo da Steam** no instalador (sem texto sobreposto ou faixas).
 - **5.549 textos traduzidos**: menus, HUD, objetivos, legendas, manuscritos
   e interface.
 - O **Setup aplica a tradução diretamente**; não abre uma segunda janela.
 - **Desinstalador no Painel de Controle** que restaura os arquivos originais.
 - Detecção automática da pasta do jogo pela Steam (AppID 108710).
 - Backup automático do `locale_config.xml` e dos arquivos de localização.
-- Visual escuro com a arte oficial limpa e créditos à tradução original.
+- Visual escuro com a arte e ícone oficiais limpos da Steam e créditos à tradução original.
 
 ## Assets
 
 - `Instalar_Traducao_Alan_Wake_PTBR_Setup.exe` — instalador (2,8 MB)
-- `Traducao_Alan_Wake_PTBR_v1.1_Source.zip` — código-fonte, dados e imagens
+- `Traducao_Alan_Wake_PTBR_v1.0_Source.zip` — código-fonte, dados e imagens
   (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
 - `LEIA-ME.txt` — instruções
@@ -26,8 +25,8 @@ a versão atual do jogo.
 ## Hashes
 
 ```
-C4CC2BF7A15E832581FAD8F0125889B885113F7218D9A209BF101A5AD60CA357  Instalar_Traducao_Alan_Wake_PTBR_Setup.exe
-E76CCD1CE11BEC6FD3047A66CEF78408F343BFD28F551F093A42FC4C53F10C42  Traducao_Alan_Wake_PTBR_v1.1_Source.zip
+D0FEEA71572519EC7DD122FB19CD3CDBFC587C40829A3F19D0D110FDD5D41E85  Instalar_Traducao_Alan_Wake_PTBR_Setup.exe
+B43AFBB7F94704961E3592C566ABD1B26E557EB0B779E971437905B2A42955DA  Traducao_Alan_Wake_PTBR_v1.0_Source.zip
 ```
 
 ## Requisitos

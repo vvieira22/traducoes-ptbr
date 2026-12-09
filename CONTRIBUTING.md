@@ -45,5 +45,5 @@ Rode essa validação localmente antes de abrir um Pull Request.
 ## Estilo
 
 - IDs em minúsculas, com hífen (`prototype-ptbr`).
-- Versões semânticas (`1.1`, `1.0.2`).
+- Versões curtas de dois números (`1.0` para reempacotamento fiel; `1.1+` quando houver evolução técnica/deltas ou adaptação de build — nunca `1.0.1`).
 - Descrições curtas, sem spoilers.

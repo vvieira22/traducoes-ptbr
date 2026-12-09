@@ -45,7 +45,7 @@
       "steam_appid": 108710,
       "build": "14596864",
       "language": "pt-BR",
-      "version": "1.1",
+      "version": "1.0",
       "status": "available",
       "summary": "Menus, HUD, objetivos, legendas, manuscritos e interface.",
       "credits": "Tribo Gamer Brasil",
@@ -55,15 +55,15 @@
         "steam"
       ],
       "installer": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.1/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
-        "sha256": "C4CC2BF7A15E832581FAD8F0125889B885113F7218D9A209BF101A5AD60CA357",
-        "size": 2887062,
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe",
+        "sha256": "D0FEEA71572519EC7DD122FB19CD3CDBFC587C40829A3F19D0D110FDD5D41E85",
+        "size": 2887003,
         "type": "inno-setup"
       },
       "source": {
-        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.1/Traducao_Alan_Wake_PTBR_v1.1_Source.zip",
-        "sha256": "E76CCD1CE11BEC6FD3047A66CEF78408F343BFD28F551F093A42FC4C53F10C42",
-        "size": 437639
+        "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Traducao_Alan_Wake_PTBR_v1.0_Source.zip",
+        "sha256": "B43AFBB7F94704961E3592C566ABD1B26E557EB0B779E971437905B2A42955DA",
+        "size": 437637
       },
       "manifest": "games/alan-wake-ptbr/manifest.json",
       "screenshots": [

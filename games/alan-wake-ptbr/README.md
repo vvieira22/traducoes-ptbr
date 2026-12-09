@@ -6,7 +6,7 @@ Tradução em português do Brasil para o **Alan Wake** da Steam
 (AppID 108710). Inclui menus, HUD, objetivos, legendas de diálogo,
 manuscritos e mensagens de interface.
 
-- **Versão da tradução:** 1.1
+- **Versão da tradução:** 1.0
 - **Jogo:** Alan Wake (Steam AppID 108710)
 - **Build alvo:** 14596864 (10/09/2024)
 - **Textos traduzidos:** 5.549
@@ -16,8 +16,8 @@ manuscritos e mensagens de interface.
 
 ## Download
 
-- [Instalador (Setup .exe)](https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.1/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe)
-- [Código-fonte (.zip) — opcional, para auditoria](https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.1/Traducao_Alan_Wake_PTBR_v1.1_Source.zip)
+- [Instalador (Setup .exe)](https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Instalar_Traducao_Alan_Wake_PTBR_Setup.exe)
+- [Código-fonte (.zip) — opcional, para auditoria](https://github.com/vvieira22/traducoes-ptbr/releases/download/alan-wake-v1.0/Traducao_Alan_Wake_PTBR_v1.0_Source.zip)
 - [Guia da Steam (BBCode pronto para copiar)](GUIA_STEAM.txt)
 
 O `.exe` é o instalador. O `Source.zip` é só para auditoria/build; não é
