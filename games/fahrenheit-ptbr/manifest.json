@@ -5,21 +5,21 @@
   "game_build": "1134738",
   "game_build_date": "2020-07-18",
   "language": "pt-BR",
-  "version": "1.0",
+  "version": "1.1",
   "status": "available",
   "patches": 4,
   "patch_total_size": 2359741,
   "override_size": 41950,
   "installer": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe",
-    "sha256": "5D3A27299C8FF441197B9F6CB7B4E758C6CDC7280780A6CA2767B135132A4320",
-    "size": 4788094,
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.1/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe",
+    "sha256": "499A380302E18646790E6916E8256B63F1F3BA542638355D050DC1A9FB862704",
+    "size": 4788107,
     "type": "inno-setup"
   },
   "source": {
-    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Traducao_Fahrenheit_PTBR_v1.0_Source.zip",
-    "sha256": "0E60D9260B9878BD2FA20B89F4DFDF4DBE6DC67B7B7939919EA36FF96654D520",
-    "size": 2587375
+    "url": "https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.1/Traducao_Fahrenheit_PTBR_v1.1_Source.zip",
+    "sha256": "AF75D09930C69B49EE2FFF2E75F23B20CB186E4A0AD800A724FA3930194D0A14",
+    "size": 2585927
   },
   "uninstall": {
     "method": "inno-setup",
@@ -47,6 +47,15 @@
     "Instalador não assinado; o código-fonte e os patches estão disponíveis para auditoria."
   ],
   "changelog": [
+    {
+      "version": "1.1",
+      "date": "2026-12-09",
+      "changes": [
+        "Versão marcada como 1.1 para refletir o novo empacotamento por patches.",
+        "Tradução original de 2,66 GB de BigFiles reduzida a ~2,3 MB de patches; instalador de 4,8 MB.",
+        "Nenhuma mudança no conteúdo traduzido."
+      ]
+    },
     {
       "version": "1.0",
       "date": "2026-12-09",

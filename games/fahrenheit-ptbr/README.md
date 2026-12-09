@@ -6,7 +6,7 @@ Tradução em português do Brasil para o **Fahrenheit: Indigo Prophecy
 Remastered** da Steam (AppID 312840). Inclui textos, legendas, menus,
 objetivos e interface.
 
-- **Versão da tradução:** 1.0
+- **Versão da tradução:** 1.1
 - **Jogo:** Fahrenheit: Indigo Prophecy Remastered (Steam AppID 312840)
 - **Build alvo:** 1134738
 - **Formato:** patches diferenciais (`zstd --patch-from`) + `override.txt`
@@ -17,8 +17,8 @@ objetivos e interface.
 
 ## Download
 
-- [Instalador (Setup .exe)](https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe)
-- [Código-fonte (.zip) — opcional, para auditoria](https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.0/Traducao_Fahrenheit_PTBR_v1.0_Source.zip)
+- [Instalador (Setup .exe)](https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.1/Instalar_Traducao_Fahrenheit_PTBR_Setup.exe)
+- [Código-fonte (.zip) — opcional, para auditoria](https://github.com/vvieira22/traducoes-ptbr/releases/download/fahrenheit-v1.1/Traducao_Fahrenheit_PTBR_v1.1_Source.zip)
 - [Guia da Steam (BBCode pronto para copiar)](GUIA_STEAM.txt)
 
 O `.exe` é o instalador. O `Source.zip` é só para auditoria/build; não é

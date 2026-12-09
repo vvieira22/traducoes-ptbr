@@ -1,4 +1,4 @@
-# Fahrenheit Remastered PT-BR — v1.0
+# Fahrenheit Remastered PT-BR — v1.1
 
 Tradução PT-BR para **Fahrenheit: Indigo Prophecy Remastered** (Steam,
 AppID 312840), build **1134738**.
@@ -16,7 +16,7 @@ AppID 312840), build **1134738**.
 ## Assets
 
 - `Instalar_Traducao_Fahrenheit_PTBR_Setup.exe` — instalador (~4,8 MB)
-- `Traducao_Fahrenheit_PTBR_v1.0_Source.zip` — código-fonte, patches e
+- `Traducao_Fahrenheit_PTBR_v1.1_Source.zip` — código-fonte, patches e
   imagens (opcional, para auditoria)
 - `SHA256SUMS.txt` — hashes
 - `LEIA-ME.txt` — instruções
@@ -25,8 +25,8 @@ AppID 312840), build **1134738**.
 ## Hashes
 
 ```
-5D3A27299C8FF441197B9F6CB7B4E758C6CDC7280780A6CA2767B135132A4320  Instalar_Traducao_Fahrenheit_PTBR_Setup.exe
-0E60D9260B9878BD2FA20B89F4DFDF4DBE6DC67B7B7939919EA36FF96654D520  Traducao_Fahrenheit_PTBR_v1.0_Source.zip
+499A380302E18646790E6916E8256B63F1F3BA542638355D050DC1A9FB862704  Instalar_Traducao_Fahrenheit_PTBR_Setup.exe
+AF75D09930C69B49EE2FFF2E75F23B20CB186E4A0AD800A724FA3930194D0A14  Traducao_Fahrenheit_PTBR_v1.1_Source.zip
 ```
 
 ## Requisitos
